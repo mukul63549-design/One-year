@@ -216,6 +216,59 @@ footer .ic{padding:6px 3px;font-size:1.3rem}
 .gc2 span{display:block;color:var(--mute);font-size:.88rem;margin-top:4px}
 .b{position:relative}
 .b[data-sw="1"]::before{content:"↩️";position:absolute;left:-34px;top:50%;transform:translateY(-50%);font-size:1.2rem}
+.erow{display:flex;gap:8px;width:100%}
+.erow .sendb{flex:1}
+.sendb.alt{background:#333}
+#edn{color:#fff;font-size:.9rem;align-self:center;text-shadow:0 0 4px #000}
+#traybtn{display:none;align-items:center;justify-content:center;background:var(--red);color:#fff;border:0;border-radius:22px;padding:10px 16px;font-family:inherit;font-size:1rem}
+#svtools{position:absolute;left:0;right:0;bottom:calc(18px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;align-items:center;gap:10px;z-index:5}
+.svrx{display:flex;gap:8px;background:rgba(0,0,0,.55);border-radius:26px;padding:6px 10px}
+.svrx button{background:none;border:0;font-size:1.6rem;cursor:pointer;padding:2px 6px}
+.svrow{display:flex;gap:10px}
+.svrow button{background:rgba(0,0,0,.6);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:20px;padding:9px 18px;font-family:inherit;font-size:.95rem;cursor:pointer}
+.stt{width:100%;border-collapse:collapse;font-size:.9rem;margin-bottom:10px}
+.stt td,.stt th{padding:5px 4px;text-align:center;border-bottom:1px solid #262626}
+.stt td:first-child,.stt th:first-child{text-align:left;color:var(--mute)}
+.mgrid{display:grid;grid-template-columns:60px repeat(7,1fr);gap:4px;align-items:center;font-size:1.15rem;text-align:center}
+.mgrid small{font-size:.7rem;color:var(--mute);text-align:left}
+.capc{background:#202020;border-radius:14px;padding:12px;margin-bottom:10px;text-align:left}
+.capc b{font-weight:400;color:var(--gold)}
+.capc .cd{color:var(--mute);font-size:.85rem;margin:4px 0}
+.capc .tx{white-space:pre-wrap;margin-top:6px}
+.capc.lock{border:1px dashed var(--gold)}
+.wyb{display:block;width:100%;background:#202020;border:1px solid var(--line);border-radius:16px;padding:18px 14px;margin-bottom:12px;color:var(--text);font-family:inherit;font-size:1.05rem;cursor:pointer}
+.wyb.on{border-color:var(--gold);background:#2a2412}
+.todp{font-size:1.2rem;line-height:1.5;background:#202020;border-radius:16px;padding:20px;margin:14px 0}
+.lb{display:grid;grid-template-columns:repeat(15,1fr);width:min(100%,420px);aspect-ratio:1;margin:0 auto;border:2px solid var(--gold);border-radius:8px;overflow:hidden;background:#161616}
+.lc{position:relative;display:flex;align-items:center;justify-content:center;font-size:.55rem;color:#777}
+.lc.p{background:#262626;box-shadow:inset 0 0 0 1px #151515}
+.lc.hA{background:#7a5a1c}.lc.hB{background:#8b2433}
+.lc.sA{background:#9a7326}.lc.sB{background:#a52d3d}
+.lc.yA{background:rgba(232,194,122,.16)}.lc.yB{background:rgba(229,56,79,.16)}.lc.yX{background:#0e0e0e}
+.lc.c{background:linear-gradient(135deg,#e8c27a,#e5384f)}
+.lc.sf::after{content:"★";position:absolute;opacity:.35}
+.tk2{width:74%;height:74%;border-radius:50%;border:2px solid #fff;display:flex;align-items:center;justify-content:center;font-size:.6rem;font-weight:700;z-index:2;color:#111}
+.tk2.A{background:#e8c27a}.tk2.B{background:#e5384f;color:#fff}
+.tk2.mv{animation:lpulse .8s infinite;cursor:pointer;box-shadow:0 0 10px #fff}
+@keyframes lpulse{50%{transform:scale(1.2)}}
+.die{font-size:3.2rem;margin:6px 0}
+.die.roll{animation:dshake .5s}
+@keyframes dshake{25%{transform:rotate(-25deg) scale(1.2)}75%{transform:rotate(25deg) scale(1.2)}}
+#drc{background:#111;border:2px solid var(--gold);border-radius:12px;touch-action:none;max-width:100%}
+.drt{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.drt .dc{width:34px;height:34px;border-radius:50%;border:3px solid #333;cursor:pointer}
+.drt .dc.on{border-color:#fff}
+.drt button{background:#262626;color:var(--text);border:1px solid var(--line);border-radius:16px;padding:8px 14px;font-family:inherit;cursor:pointer}
+.drt button.on{border-color:var(--gold);color:var(--gold)}
+.tapc{text-align:center}
+#tapb{width:112px;height:112px;border-radius:50%;border:0;background:radial-gradient(circle at 35% 30%,#ff8aa0,#e5384f 60%,#8b1429);font-size:3.2rem;box-shadow:0 0 32px rgba(229,56,79,.5);cursor:pointer;margin:6px auto 10px;display:block;animation:hbeat 1.8s ease-in-out infinite;line-height:1}
+#tapb.sent{animation:hsent .6s ease}
+@keyframes hbeat{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+@keyframes hsent{0%{transform:scale(1)}30%{transform:scale(1.35)}60%{transform:scale(.92)}100%{transform:scale(1)}}
+#hb{background:rgba(12,0,6,.88);align-items:center;justify-content:center;z-index:95;text-align:center}
+#hb .bigh{font-size:7.5rem;animation:hbeat2 .9s infinite}
+#hb #hbt{color:var(--gold);font-size:1.3rem;margin-top:14px}
+@keyframes hbeat2{0%,100%{transform:scale(1)}25%{transform:scale(1.3)}50%{transform:scale(1)}75%{transform:scale(1.2)}}
 </style>
 </head>
 <body>
@@ -224,15 +277,15 @@ footer .ic{padding:6px 3px;font-size:1.3rem}
   <div class="box">
     <div class="beat">🔒</div>
     <h1>Notes</h1>
-    <p class="sub">Password daalo</p>
+    <p class="sub">Enter password</p>
     <input id="pw" type="password" placeholder="Password" autocomplete="off" onkeydown="if(event.key==='Enter')login(false)">
-    <button class="main" id="btn" onclick="login(false)">Kholo</button>
+    <button class="main" id="btn" onclick="login(false)">Open</button>
     <div id="err"></div>
     <div id="whobox" style="display:none;margin-top:10px">
-      <button class="chip" style="width:100%;margin-bottom:10px" onclick="whoPick('Mukul')">Main Mukul hoon</button>
-      <button class="chip" style="width:100%" onclick="whoPick('Himanshi')">Main Himanshi hoon</button>
+      <button class="chip" style="width:100%;margin-bottom:10px" onclick="whoPick('Mukul')">I am Mukul</button>
+      <button class="chip" style="width:100%" onclick="whoPick('Himanshi')">I am Himanshi</button>
     </div>
-    <button class="chip" id="setupb" style="display:none;width:100%;margin-top:16px;font-size:.9rem" onclick="login(true)">🔧 Pehli baar setup</button>
+    <button class="chip" id="setupb" style="display:none;width:100%;margin-top:16px;font-size:.9rem" onclick="login(true)">🔧 First-time setup</button>
   </div>
 </div>
 
@@ -244,49 +297,62 @@ footer .ic{padding:6px 3px;font-size:1.3rem}
     <div class="menu">
       <button class="ic" onclick="toggleMenu(event)">⋮</button>
       <div class="dd" id="dd">
-        <button onclick="document.getElementById('fi').click()">🖼️ Photo bhejo (rehne wali)</button>
-        <button onclick="openMood()">😊 Mera mood set karo</button>
-        <button onclick="bossOn()">🕵️ Boss mode (chat chhupao)</button>
-        <button onclick="setPin()">🔑 Boss PIN badlo</button>
+        <button onclick="document.getElementById('fi').click()">🖼️ Send photo (stays in chat)</button>
+        <button onclick="openMood()">😊 Set my mood</button>
+        <button onclick="bossOn()">🕵️ Boss mode (hide chat)</button>
+        <button onclick="setPin()">🔑 Change boss PIN</button>
         <button id="lockb" onclick="toggleLock()">🔒 App-lock: OFF</button>
-        <button onclick="clearChat()">🧹 Chat saaf karo</button>
+        <button onclick="clearChat()">🧹 Clear chat</button>
         <button onclick="logout()">🔑 Logout</button>
       </div>
     </div>
   </header>
   <div id="bn"></div>
-  <div id="list"><div id="empty">Abhi koi message nahi.<br>Pehla message tum bhejo 🖤</div></div>
+  <div id="list"><div id="empty">No messages yet.<br>Send the first message 🖤</div></div>
   <div id="emo"></div>
   <div id="rpbar"><span id="rpt"></span><button onclick="cancelReply()">✕</button></div>
-  <div id="edbar"><span>✏️ Message edit ho raha hai</span><button onclick="cancelEdit()">✕</button></div>
+  <div id="edbar"><span>✏️ Editing message</span><button onclick="cancelEdit()">✕</button></div>
   <footer>
     <button class="ic" onclick="document.getElementById('emo').classList.toggle('on')">😊</button>
     <button class="ic" onclick="openCam()">📸</button>
     <button class="ic" onclick="recStart()">🎙️</button>
     <input type="file" id="fi" accept="image/*" style="display:none">
-    <textarea id="msg" rows="1" placeholder="Message likho..."></textarea>
+    <textarea id="msg" rows="1" placeholder="Type a message..."></textarea>
     <button id="send" onclick="sendText()">➤</button>
   </footer>
-  <div id="rec"><button onclick="recCancel()">🗑️</button><span class="rdot"></span><b id="rect">0:00</b><span style="flex:1;color:var(--mute);font-size:.9rem">Record ho raha hai...</span><button class="rsend" onclick="recSend()">➤</button></div>
+  <div id="rec"><button onclick="recCancel()">🗑️</button><span class="rdot"></span><b id="rect">0:00</b><span style="flex:1;color:var(--mute);font-size:.9rem">Recording...</span><button class="rsend" onclick="recSend()">➤</button></div>
 </div>
 
 <div class="tab on" id="tabHome">
   <div class="hs">
     <div class="hgreet" id="hgreet"></div>
-    <div class="hc"><div class="hl">Hamara saath 🖤</div><div class="hbig"><span id="hd">0</span> <small>din</small></div><div class="hclk" id="hclk">00:00:00</div></div>
-    <div class="hc"><div class="hl">Streak 🔥</div><div class="hbig" id="hstk">—</div><div class="hnote" id="hstn"></div><button class="hb p" onclick="openCam()">📸 Snap bhejo</button></div>
-    <div class="hc"><div class="hl">Mood 😊</div><div class="hrow"><div><small>Tumhara</small><span id="hm1">—</span></div><div><small id="hm2n">Unka</small><span id="hm2">—</span></div></div><button class="hb" onclick="openMood()">Mood badlo</button></div>
-    <div class="hc"><div class="hl">Jaldi bhejo ⚡</div><div class="hgrid">
+    <div class="hc tapc"><div class="hl">Thinking of you 💗</div>
+      <button id="tapb" onclick="sendTap()">💗</button>
+      <div class="hnote" id="tapn">Tap to let them know you are thinking of them</div>
+    </div>
+    <div class="hc"><div class="hl">Together 🖤</div><div class="hbig"><span id="hd">0</span> <small>days</small></div><div class="hclk" id="hclk">00:00:00</div></div>
+    <div class="hc"><div class="hl">Streak 🔥</div><div class="hbig" id="hstk">—</div><div class="hnote" id="hstn"></div><button class="hb p" onclick="openCam()">📸 Send snap</button></div>
+    <div class="hc"><div class="hl">Mood 😊</div><div class="hrow"><div><small>Yours</small><span id="hm1">—</span></div><div><small id="hm2n">Theirs</small><span id="hm2">—</span></div></div><button class="hb" onclick="openMood()">Change mood</button></div>
+    <div class="hc"><div class="hl">Quick send ⚡</div><div class="hgrid">
       <button class="hb" onclick="missYou()">🥺 Miss you</button>
       <button class="hb" onclick="goVoice()">🎙️ Voice note</button>
       <button class="hb" onclick="document.getElementById('fi').click()">🖼️ Photo</button>
       <button class="hb" onclick="openCam()">🎬 Video snap</button>
     </div></div>
-    <div class="hc"><div class="hl">Aaj ka sawal ❓</div><div id="dqbox"></div></div>
-    <div class="hc"><div class="hl">Milne tak ⏳</div><div id="meetbox"></div></div>
+    <div class="hc"><div class="hl">Question of the day ❓</div><div id="dqbox"></div></div>
+    <div class="hc"><div class="hl">Until we meet ⏳</div><div id="meetbox"></div></div>
+    <div class="hc"><div class="hl">Our stats 📊</div><div id="statbox"></div></div>
+    <div class="hc"><div class="hl">Time capsules 💌</div>
+      <div id="caplist"></div>
+      <textarea id="capt" rows="3" placeholder="Write a message for the future..." maxlength="1000"></textarea>
+      <input id="capl" placeholder="Title (optional)" maxlength="40">
+      <input id="capu" type="datetime-local">
+      <button class="hb p" onclick="capSeal()">Seal capsule 🔒</button>
+      <div class="hnote" style="margin-top:8px">The lock is kept by the app, and a capsule shows up when the app is opened after the unlock time.</div>
+    </div>
     <div class="hc"><div class="hl">Settings ⚙️</div>
       <button class="hb" onclick="bossOn()">🕵️ Boss mode</button>
-      <button class="hb" onclick="clearChat()">🧹 Chat saaf karo</button>
+      <button class="hb" onclick="clearChat()">🧹 Clear chat</button>
       <button class="hb" onclick="logout()">🔑 Logout</button>
     </div>
   </div>
@@ -312,22 +378,41 @@ footer .ic{padding:6px 3px;font-size:1.3rem}
   <canvas id="cfx"></canvas>
   <div class="ctop"><button class="cbtn" onclick="camClose()">✕</button><button class="cbtn" onclick="flipCam()">🔄</button></div>
   <div class="flt" id="flt"></div>
-  <div id="rectime"></div><div id="chint">Tap = photo · Dabaye rakho = video (5 sec)</div>
-  <div class="cbot"><button class="cbtn" onclick="document.getElementById('gp').click()">🖼️</button><button id="shut"></button><span style="width:44px"></span></div>
-  <input type="file" id="gp" accept="image/*" style="display:none">
+  <div id="rectime"></div><div id="chint">Tap = photo · Hold = video (5 sec)</div>
+  <div class="cbot"><button class="cbtn" onclick="document.getElementById('gp').click()">🖼️</button><button id="shut"></button><button id="traybtn" onclick="traySend()">📤 0</button></div>
+  <input type="file" id="gp" accept="image/*" multiple style="display:none">
 </div>
 <div class="ov" id="ed">
-  <div class="etop"><button class="cbtn" onclick="edBack()">←</button><div><button class="cbtn" onclick="addText()">Aa</button><button class="cbtn" onclick="document.getElementById('stk').classList.toggle('on')">😀</button><button class="cbtn" onclick="undoItem()">↩</button></div></div>
+  <div class="etop"><button class="cbtn" onclick="edCancel()">←</button><span id="edn"></span><div><button class="cbtn" onclick="edSave()">💾</button><button class="cbtn" onclick="addText()">Aa</button><button class="cbtn" onclick="document.getElementById('stk').classList.toggle('on')">😀</button><button class="cbtn" onclick="undoItem()">↩</button></div></div>
   <canvas id="ec"></canvas>
   <div id="stk"></div>
-  <div class="ebot"><div class="eflt" id="eflt"></div><div class="tms" id="tms"></div><button class="sendb" onclick="sendSnap()">Snap bhejo ➤</button></div>
+  <div class="ebot"><div class="eflt" id="eflt"></div><div class="tms" id="tms"></div><div class="erow"><button class="sendb alt" id="addb" onclick="trayAdd()">➕ Add another</button><button class="sendb" id="sendb" onclick="sendSnap()">Send ➤</button></div></div>
 </div>
 <div class="ov" id="vprev">
   <video id="vpv" autoplay loop playsinline></video>
-  <div class="vact"><button class="sendb" onclick="vidSend()">Video snap bhejo ➤</button><button class="sendb" style="background:#333" onclick="vprevClose()">Cancel</button></div>
+  <div class="vact"><button class="sendb" onclick="vidSend()">Send video snap ➤</button><button class="sendb" style="background:#333" onclick="vprevClose()">Cancel</button></div>
 </div>
 <div class="ov" id="moodsheet" onclick="closeMood()"><div class="gcard" id="moodlist" onclick="event.stopPropagation()"></div></div>
-<div class="ov" id="sv" onclick="svClose()"><div id="svbar"></div><img id="svimg" alt=""><video id="svvid" playsinline></video></div>
+<div class="ov" id="sv" onclick="svClose()"><div id="svbar"></div><img id="svimg" alt=""><video id="svvid" playsinline></video>
+  <div id="svtools" onclick="event.stopPropagation()">
+    <div class="svrx"><button onclick="svReact('❤️')">❤️</button><button onclick="svReact('😂')">😂</button><button onclick="svReact('😮')">😮</button><button onclick="svReact('😢')">😢</button><button onclick="svReact('🔥')">🔥</button><button onclick="svReact('👍')">👍</button></div>
+    <div class="svrow"><button onclick="svSave()">💾 Save</button><button onclick="svClose()">✕ Close</button></div>
+  </div>
+</div>
+<div class="ov" id="hb" onclick="this.classList.remove('on')"><div class="bigh">💗</div><div id="hbt"></div></div>
+<div class="ov gm" id="mg">
+  <div class="gh"><button onclick="mgClose()">←</button><b id="mgt">Game</b><span style="width:44px"></span></div>
+  <div id="mgb" style="flex:1;overflow-y:auto;padding:14px;text-align:center;width:100%"></div>
+</div>
+<div class="ov gm" id="dr">
+  <div class="gh"><button onclick="drClose()">←</button><b>Drawing board 🎨</b><button onclick="drClear()">🗑️</button></div>
+  <div style="flex:1;overflow-y:auto;display:flex;flex-direction:column;align-items:center;gap:12px;padding:6px 10px 20px;width:100%">
+    <canvas id="drc"></canvas>
+    <div class="drt" id="drcol"></div>
+    <div class="drt" id="drsz"></div>
+    <div class="drt"><button onclick="drUndo()">↩ Undo mine</button><button onclick="drSave()">💾 Save</button></div>
+  </div>
+</div>
 <div class="ov gm" id="gm">
   <div class="gh"><button onclick="gClose()">←</button><b id="gt">Game</b><span style="width:44px"></span></div>
   <div class="gstat" id="gs"></div>
@@ -336,24 +421,25 @@ footer .ic{padding:6px 3px;font-size:1.3rem}
   <div id="promo"></div>
 </div>
 <div class="ov" id="gmenu" onclick="this.classList.remove('on')">
-  <div class="gcard" onclick="event.stopPropagation()"><div style="text-align:center;color:var(--gold)">🎮 Game chuno</div><button onclick="gOpen('chess')">♟️ Chess</button><button onclick="gOpen('ttt')">❌⭕ Tic Tac Toe</button></div>
+  <div class="gcard" onclick="event.stopPropagation()"><div style="text-align:center;color:var(--gold)">🎮 Choose a game</div><button onclick="gOpen('chess')">♟️ Chess</button><button onclick="gOpen('ttt')">❌⭕ Tic Tac Toe</button></div>
 </div>
 
 <div class="ov" id="csheet" onclick="closeCsheet()"><div class="gcard" onclick="event.stopPropagation()">
-  <div style="text-align:center;color:var(--gold)">📸 Kaise photo lena hai?</div>
-  <button onclick="nativeCam(false)">📷 Phone ka camera, selfie (best quality)</button>
-  <button onclick="nativeCam(true)">📷 Phone ka camera, peeche wala (best quality)</button>
+  <div style="text-align:center;color:var(--gold)">📸 How do you want to take the photo?</div>
+  <button onclick="nativeCam(false)">📷 Phone camera, selfie (best quality)</button>
+  <button onclick="nativeCam(true)">📷 Phone camera, rear (best quality)</button>
   <button onclick="openLive()">🎥 Live filter camera</button>
-  <button onclick="closeCsheet();document.getElementById('gp').click()">🖼️ Gallery se chuno</button>
+  <button onclick="closeCsheet();document.getElementById('gp').click()">🖼️ Choose from gallery (select many)</button>
+  <button id="csend" style="display:none;background:var(--red);color:#fff" onclick="closeCsheet();traySend()">📤 Send ready snaps</button>
 </div></div>
-<input type="file" id="gc" accept="image/*" capture="user" style="display:none">
-<input type="file" id="gc2" accept="image/*" capture="environment" style="display:none">
+<input type="file" id="nc1" accept="image/*" capture="user" style="display:none">
+<input type="file" id="nc2" accept="image/*" capture="environment" style="display:none">
 <div class="ov" id="msheet" onclick="closeMsgMenu()"><div class="gcard" onclick="event.stopPropagation()">
   <div class="rxrow" id="rxrow"></div>
   <button onclick="startReply()">↩️ Reply</button>
   <button id="mCopy" onclick="copyMsg()">📋 Copy</button>
-  <button id="mEdit" onclick="startEdit()">✏️ Edit karo</button>
-  <button id="mDel" onclick="delMsg()">🗑️ Delete karo (dono ke liye)</button>
+  <button id="mEdit" onclick="startEdit()">✏️ Edit</button>
+  <button id="mDel" onclick="delMsg()">🗑️ Delete (for both)</button>
 </div></div>
 
 <div id="viewer" onclick="this.classList.remove('on')"><img id="vimg" alt=""></div>
@@ -393,7 +479,7 @@ async function unseal(m){
 var PWT='';
 function pick(n){me=n}
 function afterAuth(pw){
-  if(!me){PWT=pw;$('whobox').style.display='block';$('btn').style.display='none';$('pw').style.display='none';say('Ye phone kiska hai?',true);$('btn').disabled=false;return}
+  if(!me){PWT=pw;$('whobox').style.display='block';$('btn').style.display='none';$('pw').style.display='none';say('Whose phone is this?',true);$('btn').disabled=false;return}
   ls('ek_n',me);ls('ek_p',pw);start();
 }
 function whoPick(n){me=n;ls('ek_n',n);ls('ek_p',PWT);start()}
@@ -401,8 +487,8 @@ function say(t,ok){var e=$('err');e.style.color=ok?'#9be29b':'#ff8a8a';e.textCon
 async function login(create){
   say('');
   var pw=$('pw').value;
-  if(pw.length<8){say('Password kam se kam 8 akshar ka rakho.');return}
-  $('btn').disabled=true;say('Check kar raha hoon... 🔐',true);
+  if(pw.length<8){say('Password must be at least 8 characters.');return}
+  $('btn').disabled=true;say('Checking... 🔐',true);
   try{
     var d=await derive(pw);key=d.key;
     if(!firebase.apps.length)firebase.initializeApp(FB);
@@ -411,7 +497,7 @@ async function login(create){
     if(create){
       try{await au.createUserWithEmailAndPassword(EMAIL,d.auth)}
       catch(e){
-        if(e.code==='auth/email-already-in-use'){key=null;say('Setup pehle ho chuka hai. Ab password daalke Kholo dabao.');$('btn').disabled=false;return}
+        if(e.code==='auth/email-already-in-use'){key=null;say('Setup is already done. Enter your password and tap Open.');$('btn').disabled=false;return}
         throw e;
       }
     }else{
@@ -421,10 +507,10 @@ async function login(create){
   }catch(e){
     key=null;ls('ek_p',null);
     var c=e.code||'';
-    if(c==='auth/invalid-credential'||c==='auth/wrong-password'||c==='auth/user-not-found'||c==='auth/invalid-login-credentials')say('❌ Password galat hai.');
-    else if(c==='auth/operation-not-allowed')say('Firebase mein Email/Password sign-in chalu nahi hai. Authentication > Sign-in method mein enable karo.');
-    else if(c==='auth/too-many-requests')say('Bahut zyada koshish ho gayi. Thodi der baad dobara try karo.');
-    else if(c==='auth/network-request-failed')say('Internet nahi hai.');
+    if(c==='auth/invalid-credential'||c==='auth/wrong-password'||c==='auth/user-not-found'||c==='auth/invalid-login-credentials')say('❌ Wrong password.');
+    else if(c==='auth/operation-not-allowed')say('Email/Password sign-in is not enabled in Firebase. Enable it under Authentication > Sign-in method.');
+    else if(c==='auth/too-many-requests')say('Too many attempts. Please try again later.');
+    else if(c==='auth/network-request-failed')say('No internet connection.');
     else say('Error: '+(c||e.message));
   }
   $('btn').disabled=false;
@@ -442,7 +528,7 @@ function start(){
   $('setup').style.display='none';$('chat').style.display='flex';
   buildEmoji();
   homeInit();go('home');
-  function bad(e){banner('⚠️ Database se message nahi aa pa rahe: '+((e&&e.message)||e)+' Rules ya login check karo.')}
+  function bad(e){banner('⚠️ Cannot load messages from the database: '+((e&&e.message)||e)+' Check your rules or login.')}
   refs.msgs.limitToLast(300).on('child_added',onAdd,bad);
   refs.msgs.on('child_removed',function(s){var e=els[s.key];if(e){e.remove();delete els[s.key]}if(!$('list').querySelector('.b'))showEmpty()},bad);
   refs.msgs.on('child_changed',onChg,bad);gListen();
@@ -452,7 +538,7 @@ function start(){
   refs.base.child('mood/'+other).on('value',function(s){showMood(s.val())},bad);
   refs.base.child('seen/'+other).on('value',function(s){seenOther=s.val()||0;ticks()},bad);
   var on=false,ts=0,ty=false,conn=false;
-  function stat(){$('stat').textContent=!conn?'connect ho raha hai...':ty?'typing...':on?'online 🟢':(ts?'last seen '+fmtTime(ts):'\u00a0')}
+  function stat(){$('stat').textContent=!conn?'connecting...':ty?'typing...':on?'online 🟢':(ts?'last seen '+fmtTime(ts):'\u00a0')}
   refs.base.child('online/'+other).on('value',function(s){on=!!s.val();stat()});
   refs.base.child('ls/'+other).on('value',function(s){ts=s.val()||0;stat()});
   refs.base.child('typing/'+other).on('value',function(s){ty=!!s.val();stat()});
@@ -474,11 +560,11 @@ function start(){
   $('msg').addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey&&window.innerWidth>700){e.preventDefault();sendText()}});
   $('fi').addEventListener('change',function(){if(this.files[0])pickImg(this.files[0]);this.value=''});
 }
-function showEmpty(){var l=$('list');l.textContent='';var d=document.createElement('div');d.id='empty';d.innerHTML='Abhi koi message nahi.<br>Pehla message tum bhejo 🖤';l.appendChild(d)}
+function showEmpty(){var l=$('list');l.textContent='';var d=document.createElement('div');d.id='empty';d.innerHTML='No messages yet.<br>Send the first message 🖤';l.appendChild(d)}
 function fmtTime(t){var d=new Date(t),h=d.getHours(),m=d.getMinutes(),ap=h>=12?'pm':'am';h=h%12||12;return h+':'+(m<10?'0':'')+m+' '+ap}
 function dayLabel(t){
   var d=new Date(t),n=new Date(),y=new Date(n.getFullYear(),n.getMonth(),n.getDate()-1);
-  var k=d.toDateString();if(k===n.toDateString())return 'Aaj';if(k===y.toDateString())return 'Kal';
+  var k=d.toDateString();if(k===n.toDateString())return 'Today';if(k===y.toDateString())return 'Yesterday';
   return d.getDate()+'/'+(d.getMonth()+1)+'/'+d.getFullYear();
 }
 /* ---------- CHESS ENGINE ---------- */
@@ -586,8 +672,8 @@ function gListen(){
         var prev=GS[t];GS[t]=o.st;
         if(GM.open===t){gRender();return}
         var s=o.st;
-        if(t==='chess'){if(!s.over&&(s.w===me?'w':'b')===s.turn&&(!prev||prev.mv!==s.mv))toast('♟️ Chess mein tumhari baari hai! 🎮 se kholo')}
-        else if(!s.win&&s[s.turn==='X'?'x':'o']===me&&(!prev||prev.n!==s.n))toast('❌⭕ Tic Tac Toe mein tumhari baari hai! 🎮 se kholo');
+        if(t==='chess'){if(!s.over&&(s.w===me?'w':'b')===s.turn&&(!prev||prev.mv!==s.mv))toast('♟️ Your turn in Chess! Open the Games tab')}
+        else if(!s.win&&s[s.turn==='X'?'x':'o']===me&&(!prev||prev.n!==s.n))toast('❌⭕ Your turn in Tic Tac Toe! Open the Games tab');
       }).catch(function(){});
     });
   });
@@ -597,24 +683,24 @@ function gOpen(t){$('gmenu').classList.remove('on');GM.open=t;CG.sel=-1;$('gt').
 function gClose(){GM.open='';$('gm').classList.remove('on')}
 function gRender(){if(GM.open==='chess')renderChess();else if(GM.open==='ttt')renderTtt()}
 function gbtn(box,txt,fn){var b=document.createElement('button');b.textContent=txt;b.onclick=fn;box.appendChild(b)}
-function gErr(e){banner('⚠️ Game save nahi hua: '+((e&&e.message)||e))}
+function gErr(e){banner('⚠️ Could not save the game: '+((e&&e.message)||e))}
 
 /* ---------- chess UI ---------- */
 var GLY={K:'♚',Q:'♛',R:'♜',B:'♝',N:'♞',P:'♟'};
 function renderChess(){
   var st=GS.chess,gb=$('gb'),gs=$('gs'),gc=$('gc');
   gb.textContent='';gc.textContent='';
-  if(!st){gs.textContent='Abhi koi chess game nahi chal raha.';gbtn(gc,'♟️ Naya game shuru karo',newChess);return}
+  if(!st){gs.textContent='No chess game in progress.';gbtn(gc,'♟️ Start a new game',newChess);return}
   var my=st.w===me?'w':'b',bn=st.w==='Mukul'?'Himanshi':'Mukul';
   var turnName=st.turn==='w'?st.w:bn;
   var lg=st.over?[]:legal(st,st.turn);
   var kS=st.b.indexOf(st.turn+'K'),chk=!st.over&&kS>=0&&att(st.b,kS,st.turn==='w'?'b':'w');
   var txt;
-  if(st.over==='m')txt='🏆 Checkmate! '+(st.win==='w'?st.w:bn)+' jeet gaya/gayi 🎉';
+  if(st.over==='m')txt='🏆 Checkmate! '+(st.win==='w'?st.w:bn)+' won 🎉';
   else if(st.over==='s')txt='🤝 Stalemate, draw!';
-  else if(st.over==='r')txt='🏳️ '+(st.win==='w'?bn:st.w)+' ne resign kiya. '+(st.win==='w'?st.w:bn)+' jeet gaya/gayi 🎉';
-  else txt=(st.turn===my?'Tumhari baari':turnName+' ki baari')+(chk?' · ⚠️ Check!':'');
-  gs.textContent=txt+'  (Tum: '+(my==='w'?'⚪ safed':'⚫ kaale')+')';
+  else if(st.over==='r')txt='🏳️ '+(st.win==='w'?bn:st.w)+' resigned. '+(st.win==='w'?st.w:bn)+' won 🎉';
+  else txt=(st.turn===my?'Your move':turnName+' to move')+(chk?' · ⚠️ Check!':'');
+  gs.textContent=txt+'  (You: '+(my==='w'?'⚪ White':'⚫ Black')+')';
   var mv=(CG.sel>=0&&!st.over)?lg.filter(function(m){return m.f===CG.sel}):[];
   var cb=document.createElement('div');cb.className='cb';
   for(var i=0;i<64;i++){
@@ -630,7 +716,7 @@ function renderChess(){
     cb.appendChild(d);
   }
   gb.appendChild(cb);
-  if(st.over)gbtn(gc,'♟️ Naya game',newChess);else gbtn(gc,'🏳️ Resign',resignChess);
+  if(st.over)gbtn(gc,'♟️ New game',newChess);else gbtn(gc,'🏳️ Resign',resignChess);
 }
 function chessTap(s){
   var st=GS.chess;if(!st||st.over)return;
@@ -655,13 +741,13 @@ function chessMove(m){
   gSave('chess',n).catch(gErr);
 }
 function newChess(){
-  if(GS.chess&&!GS.chess.over&&!confirm('Chal raha game band karke naya shuru karein?'))return;
+  if(GS.chess&&!GS.chess.over&&!confirm('End the current game and start a new one?'))return;
   var n=cInit(me);GS.chess=n;CG.sel=-1;renderChess();
   gSave('chess',n).catch(gErr);
-  push({k:'t',v:'♟️ Maine Chess shuru kiya! 🎮 se khelo'}).catch(function(){});
+  push({k:'t',v:'♟️ I started a Chess game! Open the Games tab'}).catch(function(){});
 }
 function resignChess(){
-  var st=GS.chess;if(!st||st.over||!confirm('Pakka resign karna hai?'))return;
+  var st=GS.chess;if(!st||st.over||!confirm('Are you sure you want to resign?'))return;
   var my=st.w===me?'w':'b';
   var n={b:st.b,turn:st.turn,cas:st.cas,ep:st.ep,last:st.last,over:'r',win:my==='w'?'b':'w',w:st.w,mv:st.mv+1};
   GS.chess=n;renderChess();gSave('chess',n).catch(gErr);
@@ -675,12 +761,12 @@ function tttWin(b){
 }
 function renderTtt(){
   var st=GS.ttt,gb=$('gb'),gs=$('gs'),gc=$('gc');gb.textContent='';gc.textContent='';
-  if(!st){gs.textContent='Abhi koi game nahi chal raha.';gbtn(gc,'❌⭕ Naya game shuru karo',newTtt);return}
+  if(!st){gs.textContent='No game in progress.';gbtn(gc,'❌⭕ Start a new game',newTtt);return}
   var sym=st.x===me?'X':'O',w=st.win;
-  gs.textContent=w==='D'?'🤝 Draw!':w?('🏆 '+(w==='X'?st.x:st.o)+' jeet gaya/gayi 🎉'):((st.turn===sym?'Tumhari baari':(st.turn==='X'?st.x:st.o)+' ki baari')+'  (Tum: '+(sym==='X'?'❌':'⭕')+')');
+  gs.textContent=w==='D'?'🤝 Draw!':w?('🏆 '+(w==='X'?st.x:st.o)+' won 🎉'):((st.turn===sym?'Your move':(st.turn==='X'?st.x:st.o)+' to move')+'  (You: '+(sym==='X'?'❌':'⭕')+')');
   var g=document.createElement('div');g.className='tt';
   for(var i=0;i<9;i++){var b=document.createElement('button');var v=st.b[i];b.textContent=v==='X'?'❌':v==='O'?'⭕':'';(function(i){b.onclick=function(){tttTap(i)}})(i);g.appendChild(b)}
-  gb.appendChild(g);gbtn(gc,'🔄 Naya game',newTtt);
+  gb.appendChild(g);gbtn(gc,'🔄 New game',newTtt);
 }
 function tttTap(i){
   var st=GS.ttt;if(!st||st.win||st.b[i])return;
@@ -693,7 +779,7 @@ function tttTap(i){
 function newTtt(){
   var n={b:['','','','','','','','',''],turn:'X',x:me,o:other,win:'',n:0};
   GS.ttt=n;renderTtt();gSave('ttt',n).catch(gErr);
-  push({k:'t',v:'❌⭕ Maine Tic Tac Toe shuru kiya! 🎮 se khelo'}).catch(function(){});
+  push({k:'t',v:'❌⭕ I started Tic Tac Toe! Open the Games tab'}).catch(function(){});
 }
 
 /* ---------- snaps: camera, filters, editor ---------- */
@@ -731,17 +817,17 @@ var CAMF=0,facing='user',camStream=null,BASE=null,ITEMS=[],TM=5,drag=-1;
 function openCam(){if(!started)return;$('csheet').classList.add('on')}
 function closeCsheet(){$('csheet').classList.remove('on')}
 function openLive(){closeCsheet();$('cam').classList.add('on');buildFlt();startCam()}
-function nativeCam(back){closeCsheet();$(back?'gc2':'gc').click()}
+function nativeCam(back){closeCsheet();$(back?'nc2':'nc1').click()}
 async function startCam(){
   stopCam();
   try{
     camStream=await navigator.mediaDevices.getUserMedia({video:{facingMode:facing,width:{ideal:1920},height:{ideal:1080}},audio:false});
     var v=$('cv');v.srcObject=camStream;v.style.transform=facing==='user'?'scaleX(-1)':'none';
     v.onloadedmetadata=layoutFx;
-  }catch(e){toast('Camera nahi khula. 🖼️ se gallery ki photo chuno.')}
+  }catch(e){toast('Camera could not open. Pick a photo from the gallery with 🖼️.')}
 }
 function stopCam(){if(camStream){camStream.getTracks().forEach(function(t){t.stop()});camStream=null}}
-function camClose(){stopCam();$('cam').classList.remove('on')}
+function camClose(){stopCam();$('cam').classList.remove('on');TRAY=[];FQ=[];trayUi()}
 function flipCam(){facing=facing==='user'?'environment':'user';startCam()}
 function buildFlt(){
   var f=$('flt');
@@ -786,11 +872,12 @@ function pickGallery(file){
   r.onload=function(){var im=new Image();im.onload=function(){RAW=mkRaw(im,im.width,im.height,false);BASE=mkBase(RAW,RAW.width,RAW.height,false);openEd()};im.src=r.result};
   r.readAsDataURL(file);
 }
-function openEd(){ITEMS=[];TM=5;buildTms();buildStk();buildEflt();$('ed').classList.add('on');$('stk').classList.remove('on');edRender()}
+var KEEP=false;
+function openEd(){ITEMS=[];if(!KEEP)TM=5;KEEP=false;buildTms();buildStk();buildEflt();$('ed').classList.add('on');$('stk').classList.remove('on');edRender();edLabel()}
 function edBack(){$('ed').classList.remove('on')}
 function buildTms(){
   var t=$('tms');t.textContent='';
-  [3,5,10].forEach(function(s){var b=document.createElement('button');b.textContent=s+'s';b.className=s===TM?'on':'';b.onclick=function(){TM=s;buildTms()};t.appendChild(b)});
+  [3,5,10,15,30,0].forEach(function(s){var b=document.createElement('button');b.textContent=s?s+'s':'∞';b.className=s===TM?'on':'';b.onclick=function(){TM=s;buildTms()};t.appendChild(b)});
 }
 function buildStk(){
   var s=$('stk');if(s.childNodes.length)return;
@@ -800,7 +887,7 @@ function buildStk(){
     s.appendChild(x);
   });
 }
-function addText(){var t=prompt('Snap par kya likhna hai?');if(t&&t.trim()){ITEMS.push({t:'t',s:t.trim().slice(0,60),x:.5,y:.8});edRender()}}
+function addText(){var t=prompt('What do you want to write on the snap?');if(t&&t.trim()){ITEMS.push({t:'t',s:t.trim().slice(0,60),x:.5,y:.8});edRender()}}
 function undoItem(){ITEMS.pop();edRender()}
 function edRender(){
   var c=$('ec');c.width=BASE.width;c.height=BASE.height;var x=c.getContext('2d');
@@ -835,9 +922,9 @@ function edRender(){
   });
   c.addEventListener('pointerup',function(){drag=-1});
   c.addEventListener('pointercancel',function(){drag=-1});
-  $('gp').addEventListener('change',function(){if(this.files[0])pickGallery(this.files[0]);this.value=''});
-  $('gc').addEventListener('change',function(){if(this.files[0])pickGallery(this.files[0]);this.value=''});
-  $('gc2').addEventListener('change',function(){if(this.files[0])pickGallery(this.files[0]);this.value=''});
+  $('gp').addEventListener('change',function(){if(this.files.length>1)pickMany(this.files);else if(this.files[0])pickGallery(this.files[0]);this.value=''});
+  $('nc1').addEventListener('change',function(){if(this.files[0])pickGallery(this.files[0]);this.value=''});
+  $('nc2').addEventListener('change',function(){if(this.files[0])pickGallery(this.files[0]);this.value=''});
 })();
 function fitJpeg(c,cap){
   var q=.85,src=c,u=src.toDataURL('image/jpeg',q);
@@ -849,24 +936,78 @@ function fitJpeg(c,cap){
   }
   return u.length<=cap?u:null;
 }
+var TRAY=[],FQ=[];
+function trayUi(){
+  var b=$('traybtn');b.style.display=TRAY.length?'inline-flex':'none';b.textContent='📤 '+TRAY.length;
+  var c=$('csend');c.style.display=TRAY.length?'block':'none';c.textContent='📤 Send '+TRAY.length+' ready snap'+(TRAY.length>1?'s':'');
+  edLabel();
+}
+function edLabel(){
+  var n=TRAY.length+1,tot=TRAY.length+1+FQ.length;
+  $('edn').textContent=(TRAY.length||FQ.length)?'Snap '+n+(FQ.length?' of '+tot:''):'';
+  $('addb').textContent=FQ.length?'Next ➤':'➕ Add another';
+  $('sendb').textContent=(TRAY.length||FQ.length)?'Send all ➤':'Send ➤';
+}
+function pickMany(files){
+  var a=[].slice.call(files,0,10);FQ=a.slice(1);pickGallery(a[0]);
+}
+function loadNext(){KEEP=true;pickGallery(FQ.shift())}
+function edCancel(){FQ=[];edBack();edLabel()}
+function trayAdd(){
+  var c=$('ec'),u=fitJpeg(c,430000);
+  if(!u){toast('Photo is too large, please try again');return}
+  TRAY.push({u:u,d:TM});trayUi();
+  if(FQ.length){loadNext();return}
+  edBack();
+  if($('cam').classList.contains('on'))toast('Added ('+TRAY.length+'). Take another snap, then tap Send.');
+  else{toast('Added ('+TRAY.length+'). Add more or send.');openCam()}
+}
+function edSave(){
+  var c=$('ec');dl(c.toDataURL('image/jpeg',.92),'snap-'+Date.now()+'.jpg');toast('Saved to your device 💾');
+}
+function dl(u,name){var a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){a.remove()},800)}
+function sendBatch(list){
+  if(!list.length||!started)return;
+  burst(window.innerWidth/2,window.innerHeight-90);
+  var n=0;
+  list.reduce(function(p,it){return p.then(function(){return push({k:'sn',v:it.u,d:it.d}).then(function(){n++})})},Promise.resolve())
+    .then(function(){toast('📸 Sent '+n+' snap'+(n>1?'s':'')+'!');markStreak()})
+    .catch(function(e){banner('⚠️ Snap failed: '+e.message)});
+}
 function sendSnap(){
   var c=$('ec'),u=fitJpeg(c,430000);
-  if(!u){toast('Photo bahut bhaari hai, dobara try karo');return}
-  edBack();camClose();burst(window.innerWidth/2,window.innerHeight-90);
-  push({k:'sn',v:u,d:TM}).then(function(){toast('📸 Snap bhej diya!');markStreak()}).catch(function(e){banner('⚠️ Snap nahi gaya: '+e.message)});
+  if(!u){toast('Photo is too large, please try again');return}
+  var list=TRAY.concat([{u:u,d:TM}]);
+  TRAY=[];FQ=[];trayUi();edBack();camClose();sendBatch(list);
+}
+function traySend(){
+  if(!TRAY.length)return;
+  var l=TRAY;TRAY=[];FQ=[];trayUi();camClose();sendBatch(l);
 }
 var svOn=false,svTimer=null;
+var SVK=null,SVO=null;
 async function viewSnap(k,o,t){
-  if(svOn)return;svOn=true;
+  if(svOn)return;svOn=true;SVK=k;SVO=o;
   var sv=$('svvid'),si=$('svimg');
   if(o.vid){si.style.display='none';sv.style.display='block';sv.src=o.v;sv.play().catch(function(){})}
   else{sv.style.display='none';sv.removeAttribute('src');si.style.display='block';si.src=o.v}
   var bar=$('svbar');bar.style.transition='none';bar.style.width='100%';$('sv').classList.add('on');
-  setTimeout(function(){bar.style.transition='width '+o.d+'s linear';bar.style.width='0%'},60);
-  svTimer=setTimeout(svClose,o.d*1000);
+  if(o.d>0){
+    bar.style.display='block';
+    setTimeout(function(){bar.style.transition='width '+o.d+'s linear';bar.style.width='0%'},60);
+    svTimer=setTimeout(svClose,o.d*1000);
+  }else bar.style.display='none';
   try{var s=await seal({s:o.s,k:'so',v:me});await refs.msgs.child(k).set({t:t,iv:s.iv,c:s.c})}catch(e){}
 }
-function svClose(){clearTimeout(svTimer);$('sv').classList.remove('on');$('svimg').src='';var v=$('svvid');try{v.pause()}catch(e){}v.removeAttribute('src');svOn=false}
+function svReact(e){if(SVK){burst(window.innerWidth/2,window.innerHeight/2);setReact(SVK,e)}}
+function svSave(){
+  if(!SVO)return;
+  if(!confirm('The sender will be notified that you saved this snap. Save it?'))return;
+  dl(SVO.v,SVO.vid?'snap-'+Date.now()+'.webm':'snap-'+Date.now()+'.jpg');
+  toast('Saved to your device 💾');
+  push({k:'t',v:'💾 '+me+' saved a snap you sent'}).catch(function(){});
+}
+function svClose(){SVK=null;SVO=null;clearTimeout(svTimer);$('sv').classList.remove('on');$('svimg').src='';var v=$('svvid');try{v.pause()}catch(e){}v.removeAttribute('src');svOn=false}
 document.addEventListener('visibilitychange',function(){if(document.hidden&&svOn)svClose()});
 
 /* ---------- messages (with snaps) ---------- */
@@ -889,12 +1030,12 @@ function voiceEl(o,k){
   au.onended=function(){bt.textContent='▶';bars.forEach(function(x){x.className=''});du.textContent=fmtDur(o.d||0)};
   bt.onclick=function(e){
     e.stopPropagation();
-    if(au.paused){if(CURA&&CURA!==au)CURA.pause();CURA=au;au.play().catch(function(){toast('Voice note play nahi hua')})}else au.pause();
+    if(au.paused){if(CURA&&CURA!==au)CURA.pause();CURA=au;au.play().catch(function(){toast('Voice note could not play')})}else au.pause();
   };
   pl.appendChild(bt);pl.appendChild(wv);pl.appendChild(du);return pl;
 }
 function jumpTo(k){
-  var e=els[k];if(!e){toast('Wo message ab nahi dikh raha');return}
+  var e=els[k];if(!e){toast('That message is no longer available');return}
   e.scrollIntoView({block:'center',behavior:'smooth'});e.classList.add('flash');setTimeout(function(){e.classList.remove('flash')},1400);
 }
 function fill(el,o,t,k){
@@ -902,13 +1043,13 @@ function fill(el,o,t,k){
   el.textContent='';el.className='b '+(mine?'me':'th');el.onclick=null;el.ondblclick=null;
   delete el.dataset.mine;delete el.dataset.in;
   if(o.k==='del'){
-    el.classList.add('snapd');el.appendChild(document.createTextNode('🚫 Ye message delete kiya gaya'));
+    el.classList.add('snapd');el.appendChild(document.createTextNode('🚫 This message was deleted'));
     var m0=document.createElement('span');m0.className='m';m0.textContent=fmtTime(t);el.appendChild(m0);
     return;
   }
   if(o.r){
     var q=document.createElement('div');q.className='quote';
-    var qb=document.createElement('b');qb.textContent=o.r.s===me?'Tum':o.r.s;
+    var qb=document.createElement('b');qb.textContent=o.r.s===me?'You':o.r.s;
     var qt=document.createElement('span');qt.textContent=o.r.p;
     q.appendChild(qb);q.appendChild(qt);q.onclick=function(e){e.stopPropagation();jumpTo(o.r.k)};el.appendChild(q);
   }
@@ -919,12 +1060,12 @@ function fill(el,o,t,k){
     el.appendChild(voiceEl(o,k));
   }else if(o.k==='sn'){
     el.classList.add('snap');var b=document.createElement('div');b.className='sn';
-    if(mine)b.textContent=(o.vid?'🎬 Video snap bheja gaya (abhi khula nahi)':'📸 Snap bheja gaya (abhi khula nahi)');
-    else{b.textContent=(o.vid?'🎬 Video snap dekho (':'📸 Snap dekho (')+o.d+' sec)';el.classList.add('tap');el.onclick=function(){viewSnap(k,o,t)}}
+    if(mine)b.textContent=(o.vid?'🎬 Video snap sent (not opened yet)':'📸 Snap sent (not opened yet)');
+    else{b.textContent=(o.vid?'🎬 View video snap (':'📸 View snap (')+(o.d?o.d+' sec':'no limit')+')';el.classList.add('tap');el.onclick=function(){viewSnap(k,o,t)}}
     el.appendChild(b);
   }else if(o.k==='so'){
-    el.classList.add('snapd');
-    el.appendChild(document.createTextNode(o.v===me?'📸 Tumne snap dekh liya':'📸 Snap khul gaya ✓ ('+o.v+' ne dekha)'));
+    el.classList.add('snapd');el.ondblclick=function(){setReact(k,'❤️')};
+    el.appendChild(document.createTextNode(o.v===me?'📸 You viewed the snap':'📸 Snap opened ✓ (seen by '+o.v+')'));
   }else{
     var txt=String(o.v);
     if(!o.r&&/^(\p{Extended_Pictographic}|\u200d|\ufe0f|\s){1,8}$/u.test(txt)&&txt.trim())el.classList.add('big');
@@ -950,8 +1091,8 @@ function onAdd(snap){
   l.appendChild(el);els[k]=el;scrollDown();
   unseal(m).then(function(o){
     fill(el,o,t,k);
-    if(o.k==='sn'&&o.s!==me&&t>bootT-3000)toast('📸 '+o.s+' ne snap bheja!');
-  }).catch(function(){el.className='b th';el.textContent='🔒 Ye message khul nahi paya.'});
+    if(o.k==='sn'&&o.s!==me&&t>bootT-3000)toast('📸 '+o.s+' sent you a snap!');
+  }).catch(function(){el.className='b th';el.textContent='🔒 This message could not be opened.'});
 }
 function onChg(snap){
   var m=snap.val(),k=snap.key,el=els[k];
@@ -1005,19 +1146,19 @@ function startEdit(){
 function cancelEdit(){EDIT=null;var m=$('msg');m.value='';m.style.height='auto';$('edbar').style.display='none'}
 function delMsg(){
   var d=MSG;closeMsgMenu();if(!d)return;
-  if(!confirm('Ye message dono ke liye delete ho jayega. Pakka?'))return;
-  seal({s:me,k:'del'}).then(function(s){return refs.msgs.child(d.k).set({t:d.t,iv:s.iv,c:s.c})}).catch(function(e){banner('⚠️ Delete nahi hua: '+e.message)});
+  if(!confirm('This message will be deleted for both of you. Are you sure?'))return;
+  seal({s:me,k:'del'}).then(function(s){return refs.msgs.child(d.k).set({t:d.t,iv:s.iv,c:s.c})}).catch(function(e){banner('⚠️ Delete failed: '+e.message)});
 }
 function copyMsg(){
   var d=MSG;closeMsgMenu();if(!d)return;
-  try{navigator.clipboard.writeText(String(d.o.v)).then(function(){toast('Copy ho gaya')},function(){toast('Copy nahi hua')})}catch(e){toast('Copy nahi hua')}
+  try{navigator.clipboard.writeText(String(d.o.v)).then(function(){toast('Copied')},function(){toast('Could not copy')})}catch(e){toast('Could not copy')}
 }
 function prevOf(o){return o.k==='t'?String(o.v).slice(0,70):o.k==='i'?'📷 Photo':o.k==='v'?'🎙️ Voice note':''}
 function startReply(){
   var d=MSG;closeMsgMenu();if(!d)return;
   if(EDIT)cancelEdit();
   REPLY={k:d.k,s:d.o.s,p:prevOf(d.o)};
-  $('rpt').textContent='↩️ '+(REPLY.s===me?'Tum':REPLY.s)+': '+REPLY.p;
+  $('rpt').textContent='↩️ '+(REPLY.s===me?'You':REPLY.s)+': '+REPLY.p;
   $('rpbar').style.display='flex';$('msg').focus();
 }
 function cancelReply(){REPLY=null;$('rpbar').style.display='none'}
@@ -1026,13 +1167,13 @@ function sendText(){
   var t=$('msg').value.trim();if(!t||!started)return;
   if(EDIT){
     var e=EDIT;cancelEdit();
-    seal({s:me,k:'t',v:t,ed:1}).then(function(s){return refs.msgs.child(e.k).set({t:e.t,iv:s.iv,c:s.c})}).catch(function(x){banner('⚠️ Edit nahi hua: '+x.message)});
+    seal({s:me,k:'t',v:t,ed:1}).then(function(s){return refs.msgs.child(e.k).set({t:e.t,iv:s.iv,c:s.c})}).catch(function(x){banner('⚠️ Edit failed: '+x.message)});
     return;
   }
   $('msg').value='';$('msg').style.height='auto';
   refs.base.child('typing/'+me).set(false);
   burst(window.innerWidth-40,window.innerHeight-60);
-  push({k:'t',v:t,r:replyRef()}).catch(function(e){banner('⚠️ Message nahi gaya: '+e.message)});
+  push({k:'t',v:t,r:replyRef()}).catch(function(e){banner('⚠️ Message not sent: '+e.message)});
 }
 function pickImg(f){
   var r=new FileReader();
@@ -1043,7 +1184,7 @@ function pickImg(f){
       var c=document.createElement('canvas');c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);
       c.getContext('2d').drawImage(im,0,0,c.width,c.height);
       burst(window.innerWidth/2,window.innerHeight-80);
-      push({k:'i',v:c.toDataURL('image/jpeg',.6)}).catch(function(e){banner('⚠️ Photo nahi gayi: '+e.message)});
+      push({k:'i',v:c.toDataURL('image/jpeg',.6)}).catch(function(e){banner('⚠️ Photo not sent: '+e.message)});
     };
     im.src=r.result;
   };
@@ -1060,7 +1201,7 @@ function buildEmoji(){
 function toggleMenu(e){e.stopPropagation();$('dd').classList.toggle('on')}
 document.addEventListener('click',function(){var d=$('dd');if(d)d.classList.remove('on')});
 function clearChat(){
-  if(!confirm('Pura chat dono ke liye hamesha ke liye delete ho jayega. Pakka?'))return;
+  if(!confirm('The whole chat will be deleted for both of you forever. Are you sure?'))return;
   refs.msgs.remove();refs.base.child('seen').remove();refs.base.child('rd').remove();refs.base.child('rx').remove();
 }
 function burst(x,y){
@@ -1105,14 +1246,14 @@ function setReact(k,e){
   closeMsgMenu();
   var cur=(RX[k]||{})[me],ref=refs.base.child('rx/'+k+'/'+me);
   if(cur===e){ref.remove().catch(function(x){banner('⚠️ '+x.message)});return}
-  seal({e:e}).then(function(s){return ref.set({iv:s.iv,c:s.c})}).catch(function(x){banner('⚠️ Reaction nahi gaya: '+x.message)});
+  seal({e:e}).then(function(s){return ref.set({iv:s.iv,c:s.c})}).catch(function(x){banner('⚠️ Reaction failed: '+x.message)});
 }
 
 /* ---------- voice notes ---------- */
 var REC={mr:null,chunks:[],t0:0,tm:null,stream:null,mime:'',cancel:false};
 async function recStart(){
   if(!started||REC.mr)return;
-  if(!window.MediaRecorder||!navigator.mediaDevices){toast('Is browser mein voice note nahi chalta. Chrome use karo.');return}
+  if(!window.MediaRecorder||!navigator.mediaDevices){toast('Voice notes do not work in this browser. Please use Chrome.');return}
   try{
     var stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}});
     var types=['audio/webm;codecs=opus','audio/webm','audio/mp4','audio/ogg;codecs=opus'],mime='';
@@ -1124,7 +1265,7 @@ async function recStart(){
     mr.start();
     $('rec').style.display='flex';document.querySelector('footer').style.display='none';
     REC.tm=setInterval(recTick,250);recTick();
-  }catch(e){toast('Mic nahi khula. Permission allow karo.')}
+  }catch(e){toast('Microphone could not open. Please allow the permission.')}
 }
 function recTick(){
   var s=Math.floor((Date.now()-REC.t0)/1000);
@@ -1142,13 +1283,13 @@ function recDone(){
   var cancel=REC.cancel,chunks=REC.chunks,mime=REC.mime,dur=Math.round((Date.now()-REC.t0)/1000);
   recReset();
   if(cancel||!chunks.length)return;
-  if(dur<1){toast('Voice note bahut chhota tha');return}
+  if(dur<1){toast('Voice note was too short');return}
   var fr=new FileReader();
   fr.onload=function(){
     var u=fr.result;
-    if(u.length>430000){toast('Voice note bahut lamba hai, chhota bhejo');return}
+    if(u.length>430000){toast('Voice note is too long, send a shorter one');return}
     burst(window.innerWidth-40,window.innerHeight-60);
-    push({k:'v',v:u,d:dur,r:replyRef()}).catch(function(e){banner('⚠️ Voice note nahi gaya: '+e.message)});
+    push({k:'v',v:u,d:dur,r:replyRef()}).catch(function(e){banner('⚠️ Voice note not sent: '+e.message)});
   };
   fr.readAsDataURL(new Blob(chunks,{type:mime||'audio/webm'}));
 }
@@ -1157,15 +1298,15 @@ function recDone(){
 var BOSS={on:false,typed:'',expr:'',res:'0',taps:[]};
 function bossPin(){return ls('ek_pin')||'1234'}
 function setPin(){
-  var p=prompt('Naya boss PIN daalo (4 se 8 ank):',bossPin());
+  var p=prompt('Enter a new boss PIN (4 to 8 digits):',bossPin());
   if(p===null)return;
-  if(!/^\d{4,8}$/.test(p)){toast('PIN sirf 4 se 8 ank ka hona chahiye');return}
-  ls('ek_pin',p);toast('Boss PIN badal gaya. Calculator mein PIN likh ke = dabao.');
+  if(!/^\d{4,8}$/.test(p)){toast('PIN must be 4 to 8 digits');return}
+  ls('ek_pin',p);toast('Boss PIN changed. Type the PIN on the calculator and press =.');
 }
 function lockLabel(){var b=$('lockb');if(b)b.textContent='🔒 App-lock: '+(ls('ek_lock')==='1'?'ON':'OFF')}
 function toggleLock(){
   ls('ek_lock',ls('ek_lock')==='1'?'0':'1');lockLabel();
-  toast(ls('ek_lock')==='1'?'App-lock ON: app se bahar jaate hi chat calculator ban jayega':'App-lock OFF');
+  toast(ls('ek_lock')==='1'?'App-lock ON: the chat turns into a calculator when you leave the app':'App-lock OFF');
 }
 function bossShow(){$('bex').textContent=BOSS.expr.replace(/\*/g,'×').replace(/\//g,'÷').replace(/-/g,'−');$('bres').textContent=BOSS.res}
 function bossCalc(s){
@@ -1250,33 +1391,33 @@ function paintStreak(){
   var el=$('strk');
   if(n<=0){el.textContent='';el.title='';homeStreak(0,false);return}
   el.textContent='🔥'+n+(today?'':' ⏳');
-  el.title=today?'Aaj ka streak pura!':'Aaj dono snap bhejo, warna streak toot jayegi';homeStreak(n,today);
+  el.title=today?'Streak complete for today!':'Both of you send a snap today or the streak will break';homeStreak(n,today);
 }
 
 /* ---------- mood ---------- */
-var MOODS=[['😊','Khush'],['🥰','Pyaar aa raha hai'],['🥺','Yaad aa rahi hai'],['😴','Neend aa rahi hai'],['😤','Gussa'],['😢','Udaas'],['🤒','Tabiyat kharab'],['📚','Padhai mein busy'],['🍕','Bhookh lagi hai'],['😎','Mast'],['🤗','Hug chahiye']];
+var MOODS=[['😊','Happy'],['🥰','Feeling loved'],['🥺','Missing you'],['😴','Sleepy'],['😤','Angry'],['😢','Sad'],['🤒','Not feeling well'],['📚','Busy studying'],['🍕','Hungry'],['😎','Cool'],['🤗','Need a hug']];
 function openMood(){
   $('dd').classList.remove('on');
   var l=$('moodlist');l.textContent='';
-  var t=document.createElement('div');t.style.cssText='text-align:center;color:var(--gold);margin-bottom:4px';t.textContent='Aaj ka mood kya hai?';l.appendChild(t);
+  var t=document.createElement('div');t.style.cssText='text-align:center;color:var(--gold);margin-bottom:4px';t.textContent='What is your mood today?';l.appendChild(t);
   MOODS.forEach(function(m){
     var b=document.createElement('button');b.className='moodopt';b.textContent=m[0]+'  '+m[1];
     b.onclick=function(){setMood(m[0],m[1])};l.appendChild(b);
   });
-  var c=document.createElement('button');c.className='moodopt';c.textContent='✖️  Mood hata do';c.onclick=function(){setMood('','')};l.appendChild(c);
+  var c=document.createElement('button');c.className='moodopt';c.textContent='✖️  Clear mood';c.onclick=function(){setMood('','')};l.appendChild(c);
   $('moodsheet').classList.add('on');
 }
 function closeMood(){$('moodsheet').classList.remove('on')}
 function setMood(e,lb){
   closeMood();
-  if(!e){refs.base.child('mood/'+me).remove();toast('Mood hata diya');return}
-  seal({s:me,e:e,l:lb,d:ymd(new Date())}).then(function(s){return refs.base.child('mood/'+me).set({iv:s.iv,c:s.c})}).then(function(){toast('Mood set: '+e+' '+lb)}).catch(function(x){banner('⚠️ Mood nahi gaya: '+x.message)});
+  if(!e){refs.base.child('mood/'+me).remove();toast('Mood cleared');return}
+  seal({s:me,e:e,l:lb,d:ymd(new Date())}).then(function(s){return refs.base.child('mood/'+me).set({iv:s.iv,c:s.c}).then(function(){return refs.base.child('mh/'+ymd(new Date())+'/'+me).set({iv:s.iv,c:s.c})})}).then(function(){toast('Mood set: '+e+' '+lb)}).catch(function(x){banner('⚠️ Mood failed: '+x.message)});
 }
 function showMood(v){
   var el=$('mood');
   if(!v){el.textContent='';return}
   unseal(v).then(function(o){
-    el.textContent=o.d===ymd(new Date())?'Aaj ka mood: '+o.e+' '+o.l:'';
+    el.textContent=o.d===ymd(new Date())?'Mood today: '+o.e+' '+o.l:'';
   }).catch(function(){el.textContent=''});
 }
 
@@ -1289,7 +1430,7 @@ function vidMime(){
 }
 async function vrecStart(){
   var v=$('cv');
-  if(!window.MediaRecorder||!camStream||!v.videoWidth||!HTMLCanvasElement.prototype.captureStream){toast('Is phone mein video snap nahi chalega');return}
+  if(!window.MediaRecorder||!camStream||!v.videoWidth||!HTMLCanvasElement.prototype.captureStream){toast('Video snaps do not work on this phone');return}
   var vw=v.videoWidth,vh=v.videoHeight,s=Math.min(1,640/Math.max(vw,vh)),w=Math.round(vw*s),h=Math.round(vh*s);
   var c=document.createElement('canvas');c.width=w;c.height=h;var x=c.getContext('2d'),mir=facing==='user';
   VREC.on=true;
@@ -1306,7 +1447,7 @@ async function vrecStart(){
   try{var au=await navigator.mediaDevices.getUserMedia({audio:true});au.getAudioTracks().forEach(function(t){st.addTrack(t)});VREC.au=au}catch(e){VREC.au=null}
   if(!VREC.on){if(VREC.au)VREC.au.getTracks().forEach(function(t){t.stop()});return}
   var o={videoBitsPerSecond:350000,audioBitsPerSecond:24000},m=vidMime();if(m)o.mimeType=m;
-  var mr;try{mr=new MediaRecorder(st,o)}catch(e){VREC.on=false;cancelAnimationFrame(VREC.raf);toast('Video record nahi ho paya');return}
+  var mr;try{mr=new MediaRecorder(st,o)}catch(e){VREC.on=false;cancelAnimationFrame(VREC.raf);toast('Could not record the video');return}
   VREC.mr=mr;VREC.ch=[];VREC.t0=Date.now();
   mr.ondataavailable=function(e){if(e.data&&e.data.size)VREC.ch.push(e.data)};
   mr.onstop=vrecDone;mr.start(250);
@@ -1323,11 +1464,11 @@ function vrecStop(){
 function vrecDone(){
   var dur=Math.max(1,Math.round((Date.now()-VREC.t0)/1000));
   var blob=new Blob(VREC.ch,{type:'video/webm'});
-  if(blob.size<2000){toast('Video bahut chhoti thi, thoda der dabaye rakho');return}
+  if(blob.size<2000){toast('Video was too short, hold the button a bit longer');return}
   var fr=new FileReader();
   fr.onload=function(){
     var u=fr.result;
-    if(u.length>425000){toast('Video bahut bhaari ho gayi. 5 sec se chhoti banao.');return}
+    if(u.length>425000){toast('Video is too large. Make it shorter than 5 sec.');return}
     VID={u:u,d:Math.min(dur,5)};
     var pv=$('vpv');pv.src=u;$('vprev').classList.add('on');pv.play().catch(function(){});
   };
@@ -1337,7 +1478,7 @@ function vprevClose(){$('vprev').classList.remove('on');var pv=$('vpv');try{pv.p
 function vidSend(){
   if(!VID||!started)return;
   var u=VID.u,d=VID.d;vprevClose();camClose();burst(window.innerWidth/2,window.innerHeight-90);
-  push({k:'sn',v:u,d:d,vid:1}).then(function(){toast('🎬 Video snap bhej diya!');markStreak()}).catch(function(e){banner('⚠️ Video snap nahi gaya: '+e.message)});
+  push({k:'sn',v:u,d:d,vid:1}).then(function(){toast('🎬 Video snap sent!');markStreak()}).catch(function(e){banner('⚠️ Video snap failed: '+e.message)});
 }
 (function(){
   var sh=$('shut'),hold=null,held=false;
@@ -1369,12 +1510,12 @@ function go(t){
 }
 function hintOnce(){
   if(ls('ek_hint'))return;ls('ek_hint','1');
-  toast('Tip: reply ke liye message ko right swipe karo · menu ke liye dabaye rakho · ❤️ ke liye double tap');
+  toast('Tip: swipe a message right to reply · press and hold for the menu · double tap for ❤️');
 }
 function goVoice(){go('chat');setTimeout(recStart,150)}
 function missYou(){
   burst(window.innerWidth/2,window.innerHeight/2);
-  push({k:'t',v:'Miss you 🥺🖤'}).then(function(){toast('Miss you bhej diya 🥺🖤')}).catch(function(e){banner('⚠️ '+e.message)});
+  push({k:'t',v:'Miss you 🥺🖤'}).then(function(){toast('Miss you sent 🥺🖤')}).catch(function(e){banner('⚠️ '+e.message)});
 }
 
 /* ---------- swipe to reply + long press ---------- */
@@ -1400,10 +1541,10 @@ function attachGestures(el,k,o,t){
 }
 
 /* ---------- home ---------- */
-var QS=["Hamari pehli baat mein tumhe mere baare mein kya alag laga tha?","Meri kaunsi aadat tumhe sabse pyaari lagti hai?","Agar kal hum mil sakein, to sabse pehle kya karoge?","Ek jagah jahan tum mere saath jana chahte ho?","Hamari sabse favourite yaad kaun si hai?","Mujhe dekhke tumhare man mein sabse pehle kya aata hai?","Aaj tumhara din kaisa tha, ek line mein?","Ek cheez jo tum mujhse seekhna chahte ho?","Hamari kaunsi baat tumhe sabse zyada hasati hai?","5 saal baad hum kahan honge, tumhari nazar mein?","Tumhara favourite gaana aaj kaun sa hai?","Ek chhoti si baat jo mujhe tumhare baare mein pata honi chahiye?","Agar tum mere liye khana banao to kya banaoge?","Mere baare mein ek cheez jo tum hamesha yaad rakhoge?","Hamara sabse mazedaar inside joke kaun sa hai?","Tum mujhe kaise surprise karna chahte ho?","Tumhe meri kaunsi photo sabse achhi lagti hai?","Ek cheez jiske liye tum mujhe thank you kehna chahte ho?","Hum ek movie saath dekhein to kaun si?","Tumhare liye pyaar ka matlab kya hai?","Ek cheez jo tumhe mere baare mein sabse zyada yaad aati hai?","Tum mere saath kaun sa adventure karna chahoge?","Hamari relationship ke liye ek wish?","Subah uthke tum sabse pehle kya sochte ho?","Aaj kaun si cheez ne tumhe muskurane par majboor kiya?","Mere liye ek chhoti si shayari ya line likho.","Hum dono ko ek superpower mile to kaun si chunoge?","Tum mujhe pyaar se kis naam se bulana pasand karte ho?","Ek cheez jo main karun to tumhe khushi hogi?","Aaj ke liye mujhse ek wada karo."];
+var QS=["What stood out to you about me in our first conversation?","Which habit of mine do you find the sweetest?","If we could meet tomorrow, what would you do first?","A place you would like to go with me?","What is your favourite memory of us?","What is the first thing that comes to mind when you see me?","How was your day today, in one line?","Something you would like to learn from me?","What is the funniest thing about us?","Where do you think we will be in 5 years?","What is your favourite song today?","One small thing I should know about you?","If you cooked for me, what would you make?","One thing about me you will always remember?","What is our funniest inside joke?","How would you like to surprise me?","Which photo of mine do you like the most?","Something you want to say thank you to me for?","Which movie should we watch together?","What does love mean to you?","What do you miss most about me?","What adventure would you like to do with me?","One wish for our relationship?","What do you think about first thing in the morning?","What made you smile today?","Write me a short poem or a line.","If we both got a superpower, which would you choose?","What pet name do you like me calling you?","What is one thing I could do that would make you happy?","Promise me one thing for today."];
 function homeRender(){
   var hr=new Date().getHours();
-  var g=hr<5?'Shubh ratri 🌙':hr<12?'Suprabhat ☀️':hr<17?'Namaste 🌤️':hr<21?'Shubh sandhya 🌇':'Shubh ratri 🌙';
+  var g=hr<5?'Good night 🌙':hr<12?'Good morning ☀️':hr<17?'Good afternoon 🌤️':hr<21?'Good evening 🌇':'Good night 🌙';
   $('hgreet').textContent=g+', '+me;
   homeClock();
 }
@@ -1414,8 +1555,8 @@ function homeClock(){
   $('hclk').textContent=pd(Math.floor(s%86400/3600))+':'+pd(Math.floor(s%3600/60))+':'+pd(s%60);
 }
 function homeStreak(n,today){
-  $('hstk').textContent=n>0?'🔥 '+n+' din':'Abhi shuru nahi';
-  $('hstn').textContent=n<=0?'Dono aaj ek ek snap bhejo, to streak shuru ho jayegi!':today?'Aaj ka streak pura ✅':'Aaj ka snap baaki hai ⏳ Dono bhejo, warna streak toot jayegi';
+  $('hstk').textContent=n>0?'🔥 '+n+' days':'Not started yet';
+  $('hstn').textContent=n<=0?'Both of you send a snap today and the streak will start!':today?'Streak complete for today ✅':'A snap is still pending today ⏳ Both of you send one or the streak will break';
 }
 function moodLine(v,cb){
   if(!v){cb('—');return}
@@ -1425,7 +1566,7 @@ function homeInit(){
   $('hm2n').textContent=other+' ka';
   refs.base.child('mood/'+me).on('value',function(s){moodLine(s.val(),function(t){$('hm1').textContent=t})});
   refs.base.child('mood/'+other).on('value',function(s){moodLine(s.val(),function(t){$('hm2').textContent=t})});
-  meetListen();dqListen();homeRender();
+  meetListen();dqListen();homeRender();statsInit();capInit();mgListen();drInit();tapInit();
   setInterval(function(){if(TAB==='home')homeClock()},1000);
   setInterval(function(){if(TAB==='games')renderGamesTab()},2000);
   $('msg').addEventListener('focus',function(){$('chat').classList.add('kb')});
@@ -1453,21 +1594,21 @@ function dqPaint(){
   var d=new Date(),k=Math.round((new Date(d.getFullYear(),d.getMonth(),d.getDate())-new Date(2026,9,29))/864e5);
   var q=document.createElement('div');q.className='dqq';q.textContent=QS[((k%QS.length)+QS.length)%QS.length];box.appendChild(q);
   var mine=DQ.a[me],theirs=DQ.a[other];
-  function ans(n,t){var a=document.createElement('div');a.className='dqa';var b=document.createElement('b');b.textContent=n===me?'Tumhara jawab':n+' ka jawab';a.appendChild(b);a.appendChild(document.createTextNode(t));box.appendChild(a)}
+  function ans(n,t){var a=document.createElement('div');a.className='dqa';var b=document.createElement('b');b.textContent=n===me?'Your answer':n+"'s answer";a.appendChild(b);a.appendChild(document.createTextNode(t));box.appendChild(a)}
   if(!mine){
-    var ta=document.createElement('textarea');ta.id='dqin';ta.rows=3;ta.placeholder='Apna jawab likho...';box.appendChild(ta);
-    var b=document.createElement('button');b.className='hb p';b.textContent='Jawab bhejo';b.onclick=dqSend;box.appendChild(b);
+    var ta=document.createElement('textarea');ta.id='dqin';ta.rows=3;ta.placeholder='Write your answer...';box.appendChild(ta);
+    var b=document.createElement('button');b.className='hb p';b.textContent='Send answer';b.onclick=dqSend;box.appendChild(b);
     var n=document.createElement('div');n.className='hnote';n.style.marginTop='8px';
-    n.textContent=theirs!==undefined?'🔒 '+other+' ne jawab de diya! Tumhara jawab likhoge to unka dikhega.':'Dono ke jawab tabhi dikhenge jab dono likh dein.';box.appendChild(n);
+    n.textContent=theirs!==undefined?'🔒 '+other+' has answered! Write yours to see theirs.':'Both answers appear only after you both have written one.';box.appendChild(n);
   }else{
     ans(me,mine);
     if(theirs!==undefined)ans(other,theirs);
-    else{var w=document.createElement('div');w.className='hnote';w.textContent=other+' ka jawab abhi baaki hai ⏳';box.appendChild(w)}
+    else{var w=document.createElement('div');w.className='hnote';w.textContent=other+' has not answered yet ⏳';box.appendChild(w)}
   }
 }
 function dqSend(){
   var t=$('dqin').value.trim();if(!t)return;
-  seal({s:me,a:t}).then(function(s){return refs.base.child('dq/'+dqKey()+'/'+me).set({iv:s.iv,c:s.c})}).then(function(){burst(window.innerWidth/2,window.innerHeight/2);toast('Jawab bhej diya 💞')}).catch(function(e){banner('⚠️ '+e.message)});
+  seal({s:me,a:t}).then(function(s){return refs.base.child('dq/'+dqKey()+'/'+me).set({iv:s.iv,c:s.c})}).then(function(){burst(window.innerWidth/2,window.innerHeight/2);toast('Answer sent 💞')}).catch(function(e){banner('⚠️ '+e.message)});
 }
 
 /* meeting countdown */
@@ -1483,36 +1624,421 @@ function meetPaint(){
   if(MEET){
     var days=Math.ceil((new Date(MEET.d+'T00:00:00')-new Date(new Date().getFullYear(),new Date().getMonth(),new Date().getDate()))/864e5);
     var big=document.createElement('div');big.className='hbig';
-    big.textContent=days>0?days+' din baaki':days===0?'Aaj milna hai! 🥰':'Mil chuke 💞';box.appendChild(big);
-    var n=document.createElement('div');n.className='hnote';n.textContent=(MEET.l||'Milne ka din')+' · '+MEET.d;box.appendChild(n);
-    var c=document.createElement('button');c.className='hb';c.textContent='Date badlo';c.onclick=function(){MEET=null;meetPaint()};box.appendChild(c);
-    var x=document.createElement('button');x.className='hb';x.textContent='Hatao';x.onclick=function(){refs.base.child('meet').remove()};box.appendChild(x);
+    big.textContent=days>0?days+' days left':days===0?'We meet today! 🥰':'We met 💞';box.appendChild(big);
+    var n=document.createElement('div');n.className='hnote';n.textContent=(MEET.l||'Meeting day')+' · '+MEET.d;box.appendChild(n);
+    var c=document.createElement('button');c.className='hb';c.textContent='Change date';c.onclick=function(){MEET=null;meetPaint()};box.appendChild(c);
+    var x=document.createElement('button');x.className='hb';x.textContent='Remove';x.onclick=function(){refs.base.child('meet').remove()};box.appendChild(x);
   }else{
     var i1=document.createElement('input');i1.type='date';i1.id='meetd';box.appendChild(i1);
-    var i2=document.createElement('input');i2.id='meetl';i2.placeholder='Kya hai ye din? (jaise: Pehli mulaqat)';i2.maxLength=40;box.appendChild(i2);
-    var b=document.createElement('button');b.className='hb p';b.textContent='Date set karo';b.onclick=meetSet;box.appendChild(b);
+    var i2=document.createElement('input');i2.id='meetl';i2.placeholder='What is this day? (e.g. First meeting)';i2.maxLength=40;box.appendChild(i2);
+    var b=document.createElement('button');b.className='hb p';b.textContent='Set date';b.onclick=meetSet;box.appendChild(b);
   }
 }
 function meetSet(){
-  var d=$('meetd').value,l=$('meetl').value.trim();if(!d){toast('Pehle date chuno');return}
-  seal({s:me,d:d,l:l}).then(function(s){return refs.base.child('meet').set({iv:s.iv,c:s.c})}).then(function(){toast('Date set ho gayi 💞')}).catch(function(e){banner('⚠️ '+e.message)});
+  var d=$('meetd').value,l=$('meetl').value.trim();if(!d){toast('Pick a date first');return}
+  seal({s:me,d:d,l:l}).then(function(s){return refs.base.child('meet').set({iv:s.iv,c:s.c})}).then(function(){toast('Date set 💞')}).catch(function(e){banner('⚠️ '+e.message)});
 }
 
 /* games tab */
 function gStat(t){
-  var s=GS[t];if(!s)return 'Nayi game shuru karo';
-  if(t==='chess'){if(s.over)return 'Khatam ho gayi. Nayi game shuru karo';return (s.w===me?'w':'b')===s.turn?'🔴 Tumhari baari hai!':'Unki baari...'}
-  if(s.win)return 'Khatam ho gayi. Nayi game shuru karo';
-  return s[s.turn==='X'?'x':'o']===me?'🔴 Tumhari baari hai!':'Unki baari...';
+  var s=GS[t];if(!s)return 'Start a new game';
+  if(t==='chess'){if(s.over)return 'Game over. Start a new game';return (s.w===me?'w':'b')===s.turn?'🔴 Your turn!':'Their turn...'}
+  if(s.win)return 'Game over. Start a new game';
+  return s[s.turn==='X'?'x':'o']===me?'🔴 Your turn!':'Their turn...';
 }
 function renderGamesTab(){
   var box=$('gcards');if(!box)return;box.textContent='';
-  [['chess','♟️ Chess','Asli chess, ek ek chaal'],['ttt','❌⭕ Tic Tac Toe','Chhoti aur tez game']].forEach(function(g){
+  [['chess','♟️ Chess','Real chess, one move at a time'],['ttt','❌⭕ Tic Tac Toe','Quick and short game']].forEach(function(g){
     var b=document.createElement('button');b.className='gc2';
     var t=document.createElement('b');t.textContent=g[1];
     var s=document.createElement('span');s.textContent=g[2]+' · '+gStat(g[0]);
     b.appendChild(t);b.appendChild(s);b.onclick=function(){gOpen(g[0])};box.appendChild(b);
   });
+  [['ludo','🎲 Ludo','Race your 4 tokens home',function(){mgOpen('ludo')}],['wyr','🤔 Would You Rather','Pick one, then see if you match',function(){mgOpen('wyr')}],['tod','🎭 Truth or Dare','Take turns, play along',function(){mgOpen('tod')}],['draw','🎨 Drawing board','Draw together on one canvas',function(){drOpen()}]].forEach(function(g){
+    var b=document.createElement('button');b.className='gc2';
+    var t=document.createElement('b');t.textContent=g[1];
+    var s=document.createElement('span');s.textContent=g[2]+(g[0]==='draw'?'':' · '+mgStat(g[0]));
+    b.appendChild(t);b.appendChild(s);b.onclick=g[3];box.appendChild(b);
+  });
+}
+
+
+/* =================== stats + mood chart =================== */
+var ST={},MH={};
+function bump(k){if(!started||!k||k==='so'||k==='del')return;refs.base.child('st/'+me+'/'+k).transaction(function(n){return (n||0)+1})}
+(function(){var _p=push;push=function(o){return _p(o).then(function(r){bump(o&&o.k);return r})}})();
+function statsInit(){
+  refs.base.child('st').on('value',function(s){ST=s.val()||{};paintStats()});
+  refs.base.child('mh').orderByKey().limitToLast(14).on('value',function(s){
+    var v=s.val()||{},pend=0;MH={};
+    Object.keys(v).forEach(function(d){Object.keys(v[d]).forEach(function(n){
+      pend++;
+      unseal(v[d][n]).then(function(o){(MH[d]=MH[d]||{})[n]=o.e}).catch(function(){}).then(function(){pend--;if(!pend)paintStats()});
+    })});
+    if(!pend)paintStats();
+  });
+}
+function streakStats(){
+  var days=Object.keys(SD).filter(bothSent).sort(),best=0,run=0,prev=null;
+  days.forEach(function(d){
+    var t=new Date(d+'T12:00:00').getTime();
+    run=(prev!==null&&Math.round((t-prev)/864e5)===1)?run+1:1;
+    if(run>best)best=run;prev=t;
+  });
+  var d=new Date();d.setHours(12,0,0,0);var cur=bothSent(ymd(d))?1:0,p=new Date(d);
+  for(;;){p.setDate(p.getDate()-1);if(bothSent(ymd(p)))cur++;else break}
+  return {best:best,cur:cur,total:days.length};
+}
+function cnt(n,k){return (ST[n]&&ST[n][k])||0}
+function paintStats(){
+  var box=$('statbox');if(!box)return;box.textContent='';
+  var tb=document.createElement('table');tb.className='stt';
+  var hd=document.createElement('tr');['','You',other].forEach(function(x){var th=document.createElement('th');th.textContent=x;th.style.fontWeight='400';hd.appendChild(th)});tb.appendChild(hd);
+  [['Messages','t'],['Photos','i'],['Snaps','sn'],['Voice notes','v'],['Hearts 💗','heart']].forEach(function(r){
+    var tr=document.createElement('tr');
+    [r[0],cnt(me,r[1]),cnt(other,r[1])].forEach(function(x){var td=document.createElement('td');td.textContent=x;tr.appendChild(td)});tb.appendChild(tr);
+  });
+  box.appendChild(tb);
+  var s=streakStats(),n=document.createElement('div');n.className='hnote';
+  n.textContent='🔥 Current streak: '+s.cur+' · Longest: '+s.best+' · Days you both sent snaps: '+s.total;box.appendChild(n);
+  var t=document.createElement('div');t.className='hl';t.style.marginTop='8px';t.textContent='Mood this week';box.appendChild(t);
+  var g=document.createElement('div');g.className='mgrid';
+  var days=[];for(var i=6;i>=0;i--){var d=new Date();d.setDate(d.getDate()-i);days.push(d)}
+  g.appendChild(document.createElement('span'));
+  days.forEach(function(d){var x=document.createElement('small');x.style.textAlign='center';x.textContent=['S','M','T','W','T','F','S'][d.getDay()];g.appendChild(x)});
+  [me,other].forEach(function(nm){
+    var l=document.createElement('small');l.textContent=nm===me?'You':nm;g.appendChild(l);
+    days.forEach(function(d){var c=document.createElement('span');c.textContent=(MH[ymd(d)]&&MH[ymd(d)][nm])||'·';g.appendChild(c)});
+  });
+  box.appendChild(g);
+}
+
+/* =================== time capsules =================== */
+var CAPS={},CAPEL={};
+function capInit(){
+  refs.base.child('cap').on('value',function(s){
+    var v=s.val()||{},ks=Object.keys(v),left=ks.length,tmp={};
+    if(!left){CAPS={};capPaint();return}
+    ks.forEach(function(k){
+      unseal(v[k]).then(function(o){tmp[k]={k:k,u:o.u,o:o}}).catch(function(){}).then(function(){left--;if(!left){CAPS=tmp;capPaint()}});
+    });
+  });
+  setInterval(capTick,1000);
+}
+function capSeal(){
+  var v=$('capt').value.trim(),u=$('capu').value,l=$('capl').value.trim();
+  if(!v||!u){toast('Write a message and pick an unlock date and time');return}
+  var ts=new Date(u).getTime();
+  if(!(ts>Date.now())){toast('Pick a time in the future');return}
+  seal({s:me,l:l||'Time capsule',v:v,u:ts}).then(function(s){return refs.base.child('cap').push().set({iv:s.iv,c:s.c,t:firebase.database.ServerValue.TIMESTAMP})})
+   .then(function(){$('capt').value='';$('capl').value='';burst(window.innerWidth/2,window.innerHeight/2);toast('Capsule sealed 💌')}).catch(function(e){banner('⚠️ '+e.message)});
+}
+function fmtLeft(ms){
+  var s=Math.max(0,Math.floor(ms/1000)),d=Math.floor(s/86400),h2=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);
+  return (d?d+'d ':'')+h2+'h '+m+'m '+(s%60)+'s';
+}
+function capPaint(){
+  var box=$('caplist');if(!box)return;box.textContent='';CAPEL={};
+  var arr=Object.keys(CAPS).map(function(k){return CAPS[k]}).sort(function(a,b){return a.u-b.u});
+  if(!arr.length){var e=document.createElement('div');e.className='hnote';e.textContent='No capsules yet. Seal one for the future!';box.appendChild(e);return}
+  arr.forEach(function(c){
+    var o=c.o,open=Date.now()>=c.u,mine=o.s===me;
+    var d=document.createElement('div');d.className='capc'+(open?'':' lock');
+    var t=document.createElement('b');t.textContent=(open?'💌 ':'🔒 ')+(mine?'You':o.s)+' · '+o.l;d.appendChild(t);
+    var cd=document.createElement('div');cd.className='cd';
+    if(open)cd.textContent='Opened '+new Date(c.u).toLocaleString();
+    else{CAPEL[c.k]={el:cd,u:c.u};cd.textContent='Opens '+new Date(c.u).toLocaleString()+' · in '+fmtLeft(c.u-Date.now())}
+    d.appendChild(cd);
+    if(open||mine){var tx=document.createElement('div');tx.className='tx';tx.textContent=o.v;d.appendChild(tx)}
+    else{var tx2=document.createElement('div');tx2.className='cd';tx2.textContent='A surprise is waiting inside...';d.appendChild(tx2)}
+    if(mine){var b=document.createElement('button');b.className='hb';b.textContent='Delete';b.onclick=function(){if(confirm('Delete this capsule?'))refs.base.child('cap/'+c.k).remove()};d.appendChild(b)}
+    box.appendChild(d);
+  });
+}
+function capTick(){
+  var seen;try{seen=JSON.parse(ls('ek_capseen')||'null')}catch(e){seen=null}
+  var first=!seen;seen=seen||{};var ch=false,reopen=false;
+  Object.keys(CAPS).forEach(function(k){
+    var c=CAPS[k],open=Date.now()>=c.u;
+    if(CAPEL[k]){if(open)reopen=true;else CAPEL[k].el.textContent='Opens '+new Date(c.u).toLocaleString()+' · in '+fmtLeft(c.u-Date.now())}
+    if(open&&!seen[k]){seen[k]=1;ch=true;if(!first&&c.o.s!==me){toast('💌 A time capsule from '+c.o.s+' just opened!');burst(window.innerWidth/2,window.innerHeight/2)}}
+  });
+  if(ch)ls('ek_capseen',JSON.stringify(seen));
+  if(reopen)capPaint();
+}
+
+/* =================== shared mini games =================== */
+var MG={wyr:null,tod:null,ludo:null},MGO={cur:null},MGN={wyr:'Would You Rather',tod:'Truth or Dare',ludo:'Ludo'};
+function mgRef(n){return refs.base.child('mg/'+n)}
+async function mgSave(n,st){
+  var s=await seal(st),prev=MG[n]?MG[n].n:0;
+  await mgRef(n).set({n:prev+1,iv:s.iv,c:s.c});
+}
+function mgListen(){
+  ['wyr','tod','ludo'].forEach(function(n){
+    mgRef(n).on('value',function(snap){
+      var v=snap.val();
+      if(!v){MG[n]=null;mgRender(n);return}
+      unseal(v).then(function(st){
+        var prev=MG[n];MG[n]={n:v.n,st:st};
+        if(prev&&prev.n!==v.n&&st.by!==me&&MGO.cur!==n)toast('🎮 '+MGN[n]+': '+st.by+' made a move');
+        mgRender(n);
+      }).catch(function(){});
+    });
+  });
+}
+function mgStat(n){
+  var g=MG[n];if(!g)return 'Not started';
+  var st=g.st;
+  if(n==='ludo')return st.win?'Finished':(st.pl[st.turn]===me?'🔴 Your turn!':'Their turn...');
+  if(n==='wyr')return st.ans[me]?(st.ans[other]?'Both answered':'Waiting for them'):'🔴 Your answer needed';
+  return st.turn===me?'🔴 Your turn!':'Their turn...';
+}
+function mgOpen(n){MGO.cur=n;$('mgt').textContent=MGN[n];$('mg').classList.add('on');mgRender(n)}
+function mgClose(){MGO.cur=null;$('mg').classList.remove('on')}
+function mgRender(n){
+  if(TAB==='games')renderGamesTab();
+  if(MGO.cur!==n||!$('mg').classList.contains('on'))return;
+  var b=$('mgb');b.textContent='';
+  if(n==='wyr')wyrRender(b);else if(n==='tod')todRender(b);else ludoRender(b);
+}
+function mgBtn(parent,txt,fn,cls){var x=document.createElement('button');x.className='gbtn '+(cls||'p');x.textContent=txt;x.onclick=fn;parent.appendChild(x);return x}
+function mgLine(parent,txt,cls){var d=document.createElement('div');d.className=cls||'gs';d.textContent=txt;parent.appendChild(d);return d}
+function rnd(n){return Math.floor(Math.random()*n)}
+
+/* ---- Would You Rather ---- */
+var WYR=[['Always be 10 minutes late','Always be 20 minutes early'],['Have a movie night at home','Have a long walk in the rain'],['Travel to the mountains','Travel to the beach'],['Never eat sweets again','Never eat spicy food again'],['Read each other\'s mind for a day','Fly for a day'],['Talk on the phone every night','Meet in person once a month'],['Cook dinner together','Order your favourite food'],['Be able to teleport','Be able to freeze time'],['Have breakfast in bed','Have dinner under the stars'],['Watch a comedy together','Watch a romantic drama together'],['Get a surprise gift','Get a surprise trip'],['Live in a small cosy house','Live in a big modern flat'],['Have a pet dog','Have a pet cat'],['Always speak in rhymes','Always sing instead of talking'],['Win a small lottery','Get your dream job'],['Go on a road trip','Go on a train journey'],['Wake up early and watch sunrise','Stay up late and watch stars'],['Learn to dance together','Learn to cook a new cuisine together'],['Have unlimited ice cream','Have unlimited pizza'],['Know the future','Change the past'],['Have a quiet evening in','Have a lively party'],['Write a love letter','Record a love song'],['Camp in a forest','Stay in a luxury hotel'],['Only listen to old songs','Only listen to new songs'],['Be famous','Be very rich but unknown'],['Spend a day without phones','Spend a day without music'],['Have coffee dates','Have chai dates'],['Always have to hug goodbye','Always have to wave from far away'],['Explore a new city together','Revisit our favourite place'],['Share one big dessert','Order two separate ones']];
+function wyrRender(b){
+  var g=MG.wyr;
+  if(!g){mgLine(b,'Pick one of two options. Answers are revealed when you both answer.');mgBtn(b,'Start',function(){mgSave('wyr',{i:rnd(WYR.length),ans:{},by:me})});return}
+  var st=g.st,q=WYR[st.i],mine=st.ans[me],theirs=st.ans[other];
+  mgLine(b,'Would you rather...','gs');
+  ['A','B'].forEach(function(c,i){
+    var x=document.createElement('button');x.className='wyb'+(mine===c?' on':'');x.textContent=(c==='A'?'🅰️ ':'🅱️ ')+q[i];
+    x.onclick=function(){if(mine)return;var a=Object.assign({},st.ans);a[me]=c;mgSave('wyr',{i:st.i,ans:a,by:me})};b.appendChild(x);
+  });
+  if(!mine)mgLine(b,theirs?'🔒 '+other+' has answered. Pick yours to see theirs.':'Waiting for both answers...');
+  else if(!theirs)mgLine(b,'Waiting for '+other+'... ⏳');
+  else{
+    mgLine(b,mine===theirs?'💞 You both chose '+(mine==='A'?q[0]:q[1])+'!':'😄 You chose '+(mine==='A'?q[0]:q[1])+', '+other+' chose '+(theirs==='A'?q[0]:q[1]),'todp');
+    mgBtn(b,'Next question ➤',function(){var i;do{i=rnd(WYR.length)}while(i===st.i);mgSave('wyr',{i:i,ans:{},by:me})});
+  }
+}
+
+/* ---- Truth or Dare ---- */
+var TRUTHS=['What was your first impression of me?','What is a small thing I do that makes you smile?','What is your favourite memory of us?','What is one thing you were nervous to tell me?','What song reminds you of me?','What is the most embarrassing thing you did as a kid?','What is one dream you have not told anyone?','What do you miss most when we are apart?','When did you first realise you liked me?','What is your favourite photo of us and why?','What is one habit of yours you want to change?','What is the sweetest thing someone did for you?','What do you imagine we will do on our first date in person?','What is your biggest fear?','What is something you are proud of this year?','What is a food you secretly dislike?','What is the best compliment you ever received?','Which of my messages made you happiest?','What is one thing you want to do together this year?','What is a talent you wish you had?','What nickname do you secretly like?','What was your day like, honestly?','What is one thing that always cheers you up?','What do you think I am best at?','What is one thing you would change about long distance?'];
+var DARES=['Send a selfie making your silliest face.','Sing the first line of your favourite song in a voice note.','Write a two-line poem about me.','Say three nice things about me in a voice note.','Send a photo of something blue near you.','Do 10 jumping jacks and tell me how it felt.','Text me your best joke.','Draw me a quick doodle on the drawing board.','Send a voice note saying "good night" in a funny accent.','Tell me three things you are grateful for today.','Send a photo of your view right now.','Describe me in exactly five words.','Do your best dance move and describe it to me.','Send me a heart made of emojis only.','Say "I miss you" in three different languages.','Send a selfie with your hair messed up.','Tell me a secret talent of yours.','Write a mini love letter in one sentence.','Send a voice note of you laughing.','Show me what you are eating or drinking right now.','Compliment yourself out loud and send it as a voice note.','Plan a dream date in three sentences.','Send a picture of your favourite book, movie or show.','Make up a short song about our day.','Pick a word and use it in a sentence about us.'];
+function todRender(b){
+  var g=MG.tod;
+  if(!g){mgLine(b,'Take turns picking Truth or Dare. Do it, tap Done, and it passes on.');mgBtn(b,'Start',function(){mgSave('tod',{turn:me,kind:null,text:'',by:me})});return}
+  var st=g.st,myTurn=st.turn===me;
+  mgLine(b,myTurn?'🔴 Your turn':(st.turn+'\'s turn'));
+  if(!st.kind){
+    if(myTurn){mgLine(b,'Choose one:');mgBtn(b,'🙊 Truth',function(){mgSave('tod',{turn:me,kind:'T',text:TRUTHS[rnd(TRUTHS.length)],by:me})});mgBtn(b,'🔥 Dare',function(){mgSave('tod',{turn:me,kind:'D',text:DARES[rnd(DARES.length)],by:me})})}
+    else mgLine(b,'Waiting for '+st.turn+' to choose... ⏳');
+    return;
+  }
+  mgLine(b,st.kind==='T'?'🙊 Truth':'🔥 Dare','gs');
+  mgLine(b,st.text,'todp');
+  if(myTurn){
+    mgBtn(b,'✅ Done',function(){mgSave('tod',{turn:other,kind:null,text:'',by:me})});
+    mgBtn(b,'🔄 Another one',function(){var arr=st.kind==='T'?TRUTHS:DARES;mgSave('tod',{turn:me,kind:st.kind,text:arr[rnd(arr.length)],by:me})},'');
+  }else mgLine(b,st.turn+' is doing this... cheer them on! 👏');
+}
+
+/* ---- Ludo (2 players) ---- */
+var LP=[[6,1],[6,2],[6,3],[6,4],[6,5],[5,6],[4,6],[3,6],[2,6],[1,6],[0,6],[0,7],[0,8],[1,8],[2,8],[3,8],[4,8],[5,8],[6,9],[6,10],[6,11],[6,12],[6,13],[6,14],[7,14],[8,14],[8,13],[8,12],[8,11],[8,10],[8,9],[9,8],[10,8],[11,8],[12,8],[13,8],[14,8],[14,7],[14,6],[13,6],[12,6],[11,6],[10,6],[9,6],[8,5],[8,4],[8,3],[8,2],[8,1],[8,0],[7,0],[6,0]];
+var LHC={A:[[7,1],[7,2],[7,3],[7,4],[7,5]],B:[[7,13],[7,12],[7,11],[7,10],[7,9]]};
+var LST={A:0,B:26},LSAFE=[0,8,13,21,26,34,39,47];
+var LYARD={A:[[2,2],[2,3],[3,2],[3,3]],B:[[11,11],[11,12],[12,11],[12,12]]};
+function lNew(a,b){return {pl:{A:a,B:b},tok:{A:[-1,-1,-1,-1],B:[-1,-1,-1,-1]},turn:'A',die:0,nomove:false,win:null,last:'',by:a}}
+function lCell(side,r,ti){if(r<0)return LYARD[side][ti];if(r<=50)return LP[(LST[side]+r)%52];if(r<=55)return LHC[side][r-51];return [7,7]}
+function lMoves(st,side,die){var m=[];st.tok[side].forEach(function(r,i){if(r<0){if(die===6)m.push(i)}else if(r<56&&r+die<=56)m.push(i)});return m}
+function lApply(st,side,ti){
+  var o=side==='A'?'B':'A',die=st.die,n=JSON.parse(JSON.stringify(st)),r=n.tok[side][ti],nr=r<0?0:r+die,cap=false;
+  n.tok[side][ti]=nr;
+  if(nr<=50){
+    var ring=(LST[side]+nr)%52;
+    if(LSAFE.indexOf(ring)<0)n.tok[o]=n.tok[o].map(function(x){if(x>=0&&x<=50&&(LST[o]+x)%52===ring){cap=true;return -1}return x});
+  }
+  var done=nr===56;
+  if(n.tok[side].every(function(x){return x===56}))n.win=side;
+  n.turn=(n.win||die===6||cap||done)?side:o;
+  n.die=0;n.nomove=false;n.last=(cap?'captured a token! ':'')+(done?'a token reached home! ':'');
+  return n;
+}
+function lSide(st){return st.pl.A===me?'A':'B'}
+function ludoRoll(){
+  var g=MG.ludo;if(!g)return;var st=g.st,side=lSide(st);
+  if(st.pl[st.turn]!==me||st.die||st.win)return;
+  var d=1+rnd(6),n=JSON.parse(JSON.stringify(st));n.die=d;n.nomove=lMoves(st,side,d).length===0;n.by=me;n.last='';
+  mgSave('ludo',n).then(function(){if(n.nomove)setTimeout(ludoPass,1500)});
+}
+function ludoPass(){
+  var g=MG.ludo;if(!g)return;var st=g.st;
+  if(!st.nomove||!st.die)return;
+  var o=st.turn==='A'?'B':'A',n=JSON.parse(JSON.stringify(st));n.turn=o;n.die=0;n.nomove=false;n.by=me;n.last='no move possible';
+  mgSave('ludo',n);
+}
+function ludoMove(ti){
+  var g=MG.ludo;if(!g)return;var st=g.st,side=lSide(st);
+  if(st.pl[st.turn]!==me||!st.die||st.nomove||st.win)return;
+  if(lMoves(st,side,st.die).indexOf(ti)<0)return;
+  var n=lApply(st,side,ti);n.by=me;mgSave('ludo',n);
+}
+function ludoRender(b){
+  var g=MG.ludo;
+  if(!g||g.st.win){
+    if(g&&g.st.win){mgLine(b,'🏆 '+g.st.pl[g.st.win]+' won!','todp');confetti2()}
+    mgLine(b,'You play gold (first move). They play red. Roll a 6 to bring a token out. Land on the same square to send their token back.');
+    mgBtn(b,g?'Play again':'Start game',function(){mgSave('ludo',lNew(me,other))});
+    if(!g||!g.st.win)return;
+  }
+  var st=g.st,side=lSide(st),myTurn=st.pl[st.turn]===me&&!st.win;
+  if(!st.win){
+    var mvs=myTurn&&st.die&&!st.nomove?lMoves(st,side,st.die):[];
+    mgLine(b,myTurn?(st.die?(st.nomove?'No move possible...':'Tap a glowing token'):'🔴 Your turn, roll the dice'):st.pl[st.turn]+' is playing...');
+    var die=document.createElement('div');die.className='die'+(st.by!==me&&st.die?' roll':'');die.textContent=st.die?['','⚀','⚁','⚂','⚃','⚄','⚅'][st.die]:'🎲';b.appendChild(die);
+    if(st.last)mgLine(b,st.last,'hnote');
+    if(myTurn&&!st.die){var rb=mgBtn(b,'🎲 Roll',function(){die.classList.add('roll');ludoRoll()})}
+    if(st.nomove)mgBtn(b,'Skip turn',ludoPass,'');
+    lBoard(b,st,mvs,side);
+  }else lBoard(b,st,[],side);
+  var info=document.createElement('div');info.className='hnote';info.style.marginTop='10px';
+  ['A','B'].forEach(function(s){info.appendChild(document.createTextNode((s==='A'?'🟡 ':'🔴 ')+st.pl[s]+': '+st.tok[s].filter(function(x){return x===56}).length+'/4 home   '))});
+  b.appendChild(info);
+}
+function lBoard(b,st,mvs,side){
+  var bd=document.createElement('div');bd.className='lb';
+  var cells={};
+  for(var r=0;r<15;r++)for(var c=0;c<15;c++){
+    var d=document.createElement('div');d.className='lc';
+    var inA=r<6&&c<6,inB=r>8&&c>8,inX=(r<6&&c>8)||(r>8&&c<6);
+    if(inA)d.classList.add('yA');else if(inB)d.classList.add('yB');else if(inX)d.classList.add('yX');
+    else if(r>=6&&r<=8&&c>=6&&c<=8)d.classList.add('c');
+    cells[r+','+c]=d;bd.appendChild(d);
+  }
+  LP.forEach(function(p,i){var d=cells[p[0]+','+p[1]];d.classList.add('p');if(LSAFE.indexOf(i)>=0)d.classList.add('sf');if(i===0)d.classList.add('sA');if(i===26)d.classList.add('sB')});
+  ['A','B'].forEach(function(s){LHC[s].forEach(function(p){var d=cells[p[0]+','+p[1]];d.classList.remove('p');d.classList.add('h'+s)})});
+  var at={};
+  ['A','B'].forEach(function(s){st.tok[s].forEach(function(r,i){
+    if(r===56)return;
+    var p=lCell(s,r,i),k=p[0]+','+p[1];(at[k]=at[k]||[]).push({s:s,i:i});
+  })});
+  Object.keys(at).forEach(function(k){
+    var list=at[k],d=cells[k];
+    var top=list[list.length-1],t=document.createElement('div');
+    t.className='tk2 '+top.s;t.textContent=list.length>1?list.length:'';
+    var canMove=list.some(function(x){return x.s===side&&mvs.indexOf(x.i)>=0});
+    if(canMove){t.classList.add('mv');var mover=list.filter(function(x){return x.s===side&&mvs.indexOf(x.i)>=0})[0];t.onclick=function(){ludoMove(mover.i)}}
+    d.appendChild(t);
+  });
+  b.appendChild(bd);
+}
+function confetti2(){burst(window.innerWidth/2,window.innerHeight/2)}
+
+/* =================== drawing board =================== */
+var DRW={strokes:{},mine:[],cur:null,color:'#e8c27a',w:5,ready:false};
+var DRCOL=['#e8c27a','#e5384f','#ffffff','#5ac8fa','#7ddc7d','#c58bff'],DRSZ=[3,6,12];
+function drInit(){
+  var ref=refs.base.child('draw').limitToLast(400);
+  ref.on('child_added',function(s){
+    var v=s.val(),k=s.key;
+    unseal(v).then(function(o){o.t=v.t||0;DRW.strokes[k]=o;if(o.s===me&&DRW.mine.indexOf(k)<0)DRW.mine.push(k);drPaint()}).catch(function(){});
+  });
+  refs.base.child('draw').on('child_removed',function(s){delete DRW.strokes[s.key];var i=DRW.mine.indexOf(s.key);if(i>=0)DRW.mine.splice(i,1);drPaint()});
+}
+function drOpen(){
+  $('dr').classList.add('on');
+  var cv=$('drc'),w=Math.min(420,window.innerWidth-24);
+  if(!DRW.ready){
+    DRW.ready=true;cv.width=w*2;cv.height=w*2;cv.style.width=w+'px';cv.style.height=w+'px';
+    var c=$('drcol'),z=$('drsz');
+    DRCOL.forEach(function(x){var d=document.createElement('div');d.className='dc';d.style.background=x;d.onclick=function(){DRW.color=x;drTools()};c.appendChild(d)});
+    DRSZ.forEach(function(x){var b=document.createElement('button');b.textContent=x<5?'Thin':x<8?'Medium':'Thick';b.onclick=function(){DRW.w=x;drTools()};z.appendChild(b)});
+    function pos(e){var r=cv.getBoundingClientRect();return [Math.round((e.clientX-r.left)/r.width*1000),Math.round((e.clientY-r.top)/r.height*1000)]}
+    cv.addEventListener('pointerdown',function(e){try{cv.setPointerCapture(e.pointerId)}catch(z2){}DRW.cur={c:DRW.color,w:DRW.w,p:[pos(e)]};drSeg(DRW.cur,0)});
+    cv.addEventListener('pointermove',function(e){
+      var s=DRW.cur;if(!s)return;var p=pos(e),l=s.p[s.p.length-1];
+      if(Math.abs(p[0]-l[0])+Math.abs(p[1]-l[1])<4)return;
+      s.p.push(p);drSeg(s,s.p.length-2);
+    });
+    function end(){var s=DRW.cur;DRW.cur=null;if(s)drSend(s)}
+    cv.addEventListener('pointerup',end);cv.addEventListener('pointercancel',end);
+  }
+  drTools();drPaint();
+}
+function drClose(){$('dr').classList.remove('on')}
+function drTools(){
+  [].forEach.call($('drcol').children,function(d,i){d.classList.toggle('on',DRCOL[i]===DRW.color)});
+  [].forEach.call($('drsz').children,function(b,i){b.classList.toggle('on',DRSZ[i]===DRW.w)});
+}
+function drSeg(s,i){
+  var cv=$('drc'),x=cv.getContext('2d'),k=cv.width/1000,a=s.p[i],b=s.p[i+1]||s.p[i];
+  x.strokeStyle=s.c;x.lineWidth=s.w*2;x.lineCap='round';x.lineJoin='round';
+  x.beginPath();x.moveTo(a[0]*k,a[1]*k);x.lineTo(b[0]*k+(a===b?.1:0),b[1]*k);x.stroke();
+}
+function drPaint(){
+  if(!$('dr').classList.contains('on')||!DRW.ready)return;
+  var cv=$('drc'),x=cv.getContext('2d');x.clearRect(0,0,cv.width,cv.height);
+  Object.keys(DRW.strokes).map(function(k){return DRW.strokes[k]}).sort(function(a,b){return a.t-b.t}).forEach(function(s){
+    for(var i=0;i<s.p.length;i++)drSeg(s,i);
+  });
+}
+function drSend(s){
+  if(!started)return;
+  seal({s:me,c:s.c,w:s.w,p:s.p}).then(function(e){return refs.base.child('draw').push().set({iv:e.iv,c:e.c,t:firebase.database.ServerValue.TIMESTAMP})}).catch(function(e){banner('⚠️ Drawing failed: '+e.message)});
+}
+function drUndo(){var k=DRW.mine[DRW.mine.length-1];if(k)refs.base.child('draw/'+k).remove();else toast('Nothing of yours to undo')}
+function drClear(){if(confirm('Clear the whole drawing for both of you?'))refs.base.child('draw').remove()}
+function drSave(){dl($('drc').toDataURL('image/png'),'drawing-'+Date.now()+'.png');toast('Saved to your device 💾')}
+
+
+/* =================== thinking of you =================== */
+var TAPS={},LASTT=0,tapReady=false,lastSend=0;
+function agoText(t){
+  var s=Math.max(0,Math.floor((Date.now()-t)/1000));
+  if(s<60)return 'just now';
+  var m=Math.floor(s/60);if(m<60)return m+' min ago';
+  var hr=Math.floor(m/60);if(hr<24)return hr+' h ago';
+  return Math.floor(hr/24)+' d ago';
+}
+function tapInfo(){
+  var el=$('tapn');if(!el)return;
+  var mine=TAPS[me]||{},th=TAPS[other]||{},today=ymd(new Date());
+  el.textContent='Sent today: '+(mine.d===today?(mine.dc||0):0)+(th.t?' · '+other+' last tapped '+agoText(th.t):'');
+}
+function sendTap(){
+  if(!started)return;
+  var now=Date.now();if(now-lastSend<1500)return;lastSend=now;
+  var mine=TAPS[me]||{},today=ymd(new Date());
+  var rec={t:firebase.database.ServerValue.TIMESTAMP,c:(mine.c||0)+1,d:today,dc:(mine.d===today?(mine.dc||0):0)+1};
+  refs.base.child('tap/'+me).update(rec).then(function(){bump('heart')}).catch(function(e){banner('⚠️ '+e.message)});
+  if(navigator.vibrate)navigator.vibrate(30);
+  var b=$('tapb');b.classList.remove('sent');void b.offsetWidth;b.classList.add('sent');
+  burst(window.innerWidth/2,window.innerHeight/2);toast('💗 Sent. '+other+' will feel it!');
+}
+function bossOnNow(){return typeof BOSS!=='undefined'&&BOSS&&BOSS.on}
+function tapInit(){
+  refs.base.child('tap/'+me).on('value',function(s){TAPS[me]=s.val()||{};tapInfo()});
+  refs.base.child('tap/'+other).on('value',function(s){
+    var v=s.val()||{};TAPS[other]=v;tapInfo();
+    if(!v.t)return;
+    var seen=Number(ls('ek_tapseen')||0);
+    if(!tapReady){
+      tapReady=true;LASTT=v.t;
+      if(v.t>seen&&!bossOnNow())toast('💗 '+other+' was thinking of you '+agoText(v.t));
+      ls('ek_tapseen',String(v.t));return;
+    }
+    if(v.t!==LASTT){LASTT=v.t;ls('ek_tapseen',String(v.t));tapShow()}
+  });
+  setInterval(tapInfo,30000);
+}
+function tapShow(){
+  if(bossOnNow())return;
+  var o=$('hb');$('hbt').textContent=other+' is thinking of you';o.classList.add('on');
+  if(navigator.vibrate)navigator.vibrate([90,70,90,70,260]);
+  clearTimeout(tapShow.t);tapShow.t=setTimeout(function(){o.classList.remove('on')},4000);
 }
 
 /* ---------- boot ---------- */
